@@ -1,0 +1,84 @@
+{
+  "text": [],
+  "stickers": [
+    {
+      "id": "sticker_agent_01",
+      "kind": "static_sticker",
+      "kind_zh": "A small white four-point sparkle mark recurs near the lower-right across multiple shots; it reads as a graphic/watermark, but its origin is unknown.",
+      "t0": 0.0,
+      "t1": 30.0,
+      "bbox": null,
+      "where": "Near the lower-right edge of the vertical frame.",
+      "confidence": "confirmed",
+      "source": "agent",
+      "persistent": {
+        "cuts": 18
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "t": 1.59,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "cut",
+        "dt": -0.048,
+        "ref": null
+      }
+    },
+    {
+      "t": 6.13,
+      "type": "whoosh",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "cut",
+        "dt": -0.047,
+        "ref": null
+      }
+    },
+    {
+      "t": 9.83,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 10.94,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "cut",
+        "dt": -0.148,
+        "ref": null
+      }
+    },
+    {
+      "t": 18.83,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 19.93,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    }
+  ]
+}

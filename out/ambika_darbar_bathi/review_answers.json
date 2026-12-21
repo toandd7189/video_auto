@@ -1,0 +1,964 @@
+{
+  "by": "Codex visual review",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.54",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "Highly polished, soft-focus skin and unusually uniform amber bloom; no reliable camera-origin detail survives the platform compression.",
+        "The clip's visual treatment is consistent with the synthetic cinematic look in the remaining shots."
+      ],
+      "description": "Vertical establishing view of a woman in an ivory sari kneeling at a carved home shrine; brass lamps, flower offerings, tall sunlit windows and a warm tiled floor. The camera drifts slightly closer.",
+      "narrative": {
+        "role": "hook",
+        "point": "An intimate morning prayer ritual opens the ad and sets its devotional mood."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "A photorealistic AI-generated vertical cinematic frame: an Indian mother in an ivory sari kneels beside a carved wooden home shrine, brass lamps and marigold offerings, tall sunlit windows, warm terracotta floor, soft amber window light, shallow depth of field.",
+        "video_prompt": "The mother makes a small offering at the shrine as the virtual camera slowly pushes in; the brass lamp flame flickers and the sari edge shifts gently.",
+        "video_prompt_en": "The mother makes a small offering at the shrine as the virtual camera slowly pushes in; the brass lamp flame flickers and the sari edge shifts gently.",
+        "motion_prompt": "Slow subtle push-in; the kneeling pose remains steady while the hands make a small offering and the lamp flame flickers.",
+        "motion_prompt_en": "Slow subtle push-in; the kneeling pose remains steady while the hands make a small offering and the lamp flame flickers."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "calm",
+        "intensity": "low",
+        "face": "eyes lowered toward the shrine; mouth relaxed",
+        "body": "kneels, leaning toward the altar with small hand movements",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "1.54-3.04",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The girl's face and fabric stay unusually smooth as the walking motion glides forward; the scene retains the same generated, softly bloomed finish."
+      ],
+      "description": "A young girl in a mustard-yellow outfit with green trim walks into the same sunlit room toward the shrine; full-body view with carved pillars and chairs framing her.",
+      "narrative": {
+        "role": "context",
+        "point": "The child joins the ritual, establishing the mother-and-daughter relationship."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical frame of a young Indian girl in a mustard-yellow traditional outfit with green border walking into a warm home prayer room, carved wooden pillars, tall windows, shrine in the background, full-body composition, soft morning light.",
+        "video_prompt": "The girl takes a few measured steps toward the shrine and glances toward it; the virtual camera holds a steady, gentle forward drift.",
+        "video_prompt_en": "The girl takes a few measured steps toward the shrine and glances toward it; the virtual camera holds a steady, gentle forward drift.",
+        "motion_prompt": "A young girl takes a few slow steps toward the shrine, then settles and turns her gaze toward it; gentle camera drift.",
+        "motion_prompt_en": "A young girl takes a few slow steps toward the shrine, then settles and turns her gaze toward it; gentle camera drift."
+      },
+      "performance": {
+        "who": "Girl",
+        "emotion": "curious",
+        "intensity": "low",
+        "face": "soft smile; gaze turns toward the shrine",
+        "body": "walks slowly into the room with arms relaxed at her sides",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "3.04-4.54",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The brass, flower and skin textures are very smooth and tightly controlled, with soft cinematic bloom; the frame sequence has slight texture drift typical of generated imagery."
+      ],
+      "description": "Close view of a brass oil lamp and puja offerings on a dark stone altar, with hanging bells, marigolds and white flowers; hands arrange the offerings in the foreground.",
+      "narrative": {
+        "role": "mood",
+        "point": "A detail of the altar reinforces the sacred, sensory setting."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical close-up of a brass oil lamp on a dark stone home altar, hanging temple bells, marigolds and white jasmine, hands arranging flowers, warm window bokeh and shallow focus.",
+        "video_prompt": "Hands gently arrange flowers near the lamp; the flame flickers and the camera makes a short, slow push across the brass offerings.",
+        "video_prompt_en": "Hands gently arrange flowers near the lamp; the flame flickers and the camera makes a short, slow push across the brass offerings.",
+        "motion_prompt": "Hands make a small flower offering; the flame flickers as the camera drifts closer.",
+        "motion_prompt_en": "Hands make a small flower offering; the flame flickers as the camera drifts closer."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "4.54-6.08",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "Highly polished faces and golden glow; tiny facial and fabric details shift between adjacent frames while the scene remains soft and cinematic."
+      ],
+      "description": "The mother in an ivory sari smiles at the girl in yellow and touches her forehead beside the carved shrine; warm medium shot.",
+      "narrative": {
+        "role": "info",
+        "point": "A tender blessing makes the ritual personal and family-centered."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical medium shot of an Indian mother in an ivory sari gently blessing her daughter in a mustard-yellow outfit beside an ornate wooden home shrine, jasmine in the mother's hair, warm brass light.",
+        "video_prompt": "The mother lifts her hand and gently touches the girl's forehead; the girl looks up at her, both holding a quiet smile as the camera eases closer.",
+        "video_prompt_en": "The mother lifts her hand and gently touches the girl's forehead; the girl looks up at her, both holding a quiet smile as the camera eases closer.",
+        "motion_prompt": "The mother raises a hand to bless the child; the girl looks up and holds still, both with a restrained warm smile.",
+        "motion_prompt_en": "The mother raises a hand to bless the child; the girl looks up and holds still, both with a restrained warm smile."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "tender",
+        "intensity": "low",
+        "face": "gentle smile; eyes on the girl",
+        "body": "leans slightly toward the child and raises one hand to touch her forehead",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_005",
+      "time": "6.08-7.17",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The package lettering and fine printed artwork are not stable enough to treat as verified packaging; skin and cloth retain the same polished synthetic finish."
+      ],
+      "description": "The mother holds an Ambika Darbar Bathi incense carton toward the camera while the daughter stands behind her; the label is presented as the product reveal.",
+      "narrative": {
+        "role": "info",
+        "point": "The product enters the story through a simple in-hand reveal."
+      },
+      "embedded_assets": [
+        {
+          "kind": "ai_image",
+          "is_real_material": false,
+          "name": "Generated Ambika Darbar Bathi incense carton representation",
+          "note": "Printed carton/logo appears within the generated scene; supply authentic pack artwork or a product photo as a reference for brand-accurate recreation."
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical product-ad frame: Indian mother in an ivory sari holding a front-facing Ambika Darbar Bathi incense carton, her young daughter softly visible behind, brass lamp and flowers on a table, warm window light, shallow depth of field.",
+        "video_prompt": "The mother presents the carton briefly, then draws an incense stick from it; the daughter watches quietly while the camera makes a slight push toward the package.",
+        "video_prompt_en": "The mother presents the carton briefly, then draws an incense stick from it; the daughter watches quietly while the camera makes a slight push toward the package.",
+        "motion_prompt": "She holds the carton facing camera, then reaches for an incense stick; keep the package legible and stable in the foreground.",
+        "motion_prompt_en": "She holds the carton facing camera, then reaches for an incense stick; keep the package legible and stable in the foreground."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "calm",
+        "intensity": "low",
+        "face": "eyes lowered toward the product; slight smile",
+        "body": "holds the carton upright at chest level and begins taking an incense stick",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "overlay_text": []
+    },
+    {
+      "id": "shot_006",
+      "time": "7.17-8.33",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The ember and packaging details look polished and slightly unstable across frames; the scene has idealized soft light and shallow focus."
+      ],
+      "description": "Medium close-up of the mother lighting a black incense stick from a small brass diya, with the daughter and white product carton visible behind her.",
+      "narrative": {
+        "role": "info",
+        "point": "The ad demonstrates the product in use by lighting an incense stick."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical close-medium frame of an Indian mother in a cream sari lighting an incense stick from a small brass oil lamp, daughter behind her, product carton at the table edge, warm daylight through a window, soft bokeh.",
+        "video_prompt": "She lowers the incense tip to the diya, pauses as it catches, then lifts it; the child remains in the soft-focus background and the flame flickers.",
+        "video_prompt_en": "She lowers the incense tip to the diya, pauses as it catches, then lifts it; the child remains in the soft-focus background and the flame flickers.",
+        "motion_prompt": "Lower the incense tip to the flame, let the tip glow, then lift it; slight camera push-in.",
+        "motion_prompt_en": "Lower the incense tip to the flame, let the tip glow, then lift it; slight camera push-in."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "focused",
+        "intensity": "low",
+        "face": "eyes lowered to the stick; mouth relaxed",
+        "body": "carefully lowers the incense tip toward the diya flame",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_007",
+      "time": "8.33-10.79",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "Smoke forms exceptionally clean ornamental curls with little turbulent breakup; the transition from face and flame to ember and smoke is highly stylized and visually synthetic."
+      ],
+      "description": "Extreme close-up moves from the mother's profile and a bright flame to the glowing incense tip and a large curling smoke plume.",
+      "narrative": {
+        "role": "mood",
+        "point": "A macro ember-and-smoke transition turns fragrance into the ad's visual motif."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical macro of a glowing incense ember in the foreground, the soft edge of a woman's face at frame left, brass lamp below, warm brown bokeh, luminous white smoke, shallow focus.",
+        "video_prompt": "The framing tightens toward the glowing tip; smoke unfurls in smooth decorative curls as the ember glows, then the woman's face falls out of focus.",
+        "video_prompt_en": "The framing tightens toward the glowing tip; smoke unfurls in smooth decorative curls as the ember glows, then the woman's face falls out of focus.",
+        "motion_prompt": "Slow push from the partial profile and flame toward the glowing incense tip; smoke curls upward in a soft, stylized plume.",
+        "motion_prompt_en": "Slow push from the partial profile and flame toward the glowing incense tip; smoke curls upward in a soft, stylized plume."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_008",
+      "time": "10.79-12.08",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The white smoke loops remain unusually smooth and decorative; facial and textile detail is uniformly polished and shifts subtly between frames."
+      ],
+      "description": "The mother and a younger girl stand at the shrine in prayer; the mother holds incense while the child folds her hands, with smoke drifting across the altar.",
+      "narrative": {
+        "role": "context",
+        "point": "The product is placed inside a shared family prayer ritual."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical medium-wide frame of an Indian mother in an ivory sari and young girl in a pale blue dress at a flower-decorated home shrine, hands in prayer, incense smoke, warm window backlight and soft depth of field.",
+        "video_prompt": "The mother holds the incense while the girl keeps her palms together; smoke drifts across the shrine and the camera makes a gentle lateral move.",
+        "video_prompt_en": "The mother holds the incense while the girl keeps her palms together; smoke drifts across the shrine and the camera makes a gentle lateral move.",
+        "motion_prompt": "The child holds a prayer pose as the mother steadies the incense; smoke drifts upward and the camera eases slightly sideways.",
+        "motion_prompt_en": "The child holds a prayer pose as the mother steadies the incense; smoke drifts upward and the camera eases slightly sideways."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "peaceful",
+        "intensity": "low",
+        "face": "eyes lowered; faint smile",
+        "body": "stands beside the child holding incense at chest height",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_009",
+      "time": "12.08-13.33",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The smoke draws smooth repeated loops against the window; clothing folds and edges have the same glossy, generated finish as the other scenes."
+      ],
+      "description": "A woman in a deep green sari tends incense beside a girl in yellow at the altar; the camera holds a side view of their quiet interaction.",
+      "narrative": {
+        "role": "mood",
+        "point": "A second ritual vignette sustains the family-and-fragrance theme."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical side view of an Indian mother in a deep green sari tending incense at a home altar beside her daughter in yellow, marigold garlands, sunlit window, warm amber palette, shallow cinematic focus.",
+        "video_prompt": "The mother slowly moves the incense above the altar while the girl watches; smoke traces soft curls and the camera remains steady with a slight push.",
+        "video_prompt_en": "The mother slowly moves the incense above the altar while the girl watches; smoke traces soft curls and the camera remains steady with a slight push.",
+        "motion_prompt": "The mother makes a small incense offering above the altar; the girl watches and smoke rises in looping ribbons.",
+        "motion_prompt_en": "The mother makes a small incense offering above the altar; the girl watches and smoke rises in looping ribbons."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "calm",
+        "intensity": "low",
+        "face": "eyes lowered; relaxed expression",
+        "body": "holds incense near the altar while standing close to the girl",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_010",
+      "time": "13.33-14.88",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The smoke contours are clean, ribbon-like and unusually persistent; hand and stick textures appear smoothly rendered."
+      ],
+      "description": "Close-up of a hand holding several incense sticks over a brass lamp and marigolds; pale smoke curls against a bright window.",
+      "narrative": {
+        "role": "mood",
+        "point": "A smoke close-up gives the fragrance a visual signature."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical close-up of a bangled hand holding three dark incense sticks over a brass diya and marigold flowers, white smoke curling against a bright window, shallow focus, warm amber light.",
+        "video_prompt": "The hand steadies the incense as smoke rises in elegant curls; the camera drifts slightly toward the glowing lamp and flowers.",
+        "video_prompt_en": "The hand steadies the incense as smoke rises in elegant curls; the camera drifts slightly toward the glowing lamp and flowers.",
+        "motion_prompt": "Hold the incense sticks nearly still while smoke rises and curls; a very slight camera drift toward the lamp.",
+        "motion_prompt_en": "Hold the incense sticks nearly still while smoke rises and curls; a very slight camera drift toward the lamp."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_011",
+      "time": "14.88-16.17",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The facial motion is very smooth and the skin is unusually polished; the smile and eyelid movement are subtly synthesized-looking."
+      ],
+      "description": "Close-up of the girl in yellow as she looks upward, closes her eyes and smiles softly; incense smoke and warm bokeh fill the background.",
+      "narrative": {
+        "role": "payoff",
+        "point": "The child's pleased expression suggests the ritual feels comforting."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical portrait of a young Indian girl in a mustard-yellow embroidered outfit, eyes gently closing into a small smile, warm incense haze and golden bokeh behind, soft side light.",
+        "video_prompt": "The girl glances upward, slowly closes her eyes and lets a restrained smile form; keep the head almost still as smoke passes softly behind.",
+        "video_prompt_en": "The girl glances upward, slowly closes her eyes and lets a restrained smile form; keep the head almost still as smoke passes softly behind.",
+        "motion_prompt": "Her gaze lifts, eyelids close, then a gentle smile forms; hold the close-up with only subtle head movement.",
+        "motion_prompt_en": "Her gaze lifts, eyelids close, then a gentle smile forms; hold the close-up with only subtle head movement."
+      },
+      "performance": {
+        "who": "Girl",
+        "emotion": "joy",
+        "intensity": "low",
+        "face": "gaze lifts; eyelids close; corners of mouth rise into a smile",
+        "body": "holds her head steady with hands outside the crop",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_012",
+      "time": "16.17-18.12",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The mother-child interaction is visually coherent, but face, hair and sari details have a soft, polished, synthetic quality and drift slightly across frames."
+      ],
+      "description": "The mother in green places a hand on the daughter's shoulder; the girl looks up at her and smiles in front of the shrine.",
+      "narrative": {
+        "role": "payoff",
+        "point": "A shared smile resolves the devotional sequence into a warm family moment."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical medium shot of an Indian mother in an emerald sari resting a hand on her young daughter's shoulder, the girl in yellow looking up at her, flowered home shrine and incense haze behind, warm cinematic lighting.",
+        "video_prompt": "The mother looks down and gently touches the girl's shoulder; the child looks up and smiles, with a small natural head turn and a slight camera push.",
+        "video_prompt_en": "The mother looks down and gently touches the girl's shoulder; the child looks up and smiles, with a small natural head turn and a slight camera push.",
+        "motion_prompt": "The mother rests a hand on the child's shoulder; the girl turns her gaze up and they exchange a soft smile.",
+        "motion_prompt_en": "The mother rests a hand on the child's shoulder; the girl turns her gaze up and they exchange a soft smile."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "affection",
+        "intensity": "low",
+        "face": "mother smiles down; girl looks up with a small smile",
+        "body": "mother rests one hand on the girl's shoulder; girl tilts her face upward",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_013",
+      "time": "18.12-19.38",
+      "label_probs": {
+        "still_motion": 0.96,
+        "ai_video": 0.04
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "Frame-to-frame motion is a rigid whole-frame transform with no detected local movement; this is a still image with a subtle pan/zoom rather than a moving live-action shot.",
+        "The source image has the same idealized warm, soft-focus treatment as the generated scenes."
+      ],
+      "description": "A brass diya centered among orange and white flowers on the altar; the whole image drifts as a near-still push/pan with no independent subject motion.",
+      "narrative": {
+        "role": "mood",
+        "point": "The lamp and flowers provide a quiet devotional breath between family scenes."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "AI-generated still image, vertical composition: a polished brass oil lamp centered among marigold and white flowers on a home altar, warm window bokeh, golden highlights, shallow depth of field.",
+        "video_prompt": "Use the still image with a very slow, subtle push-in; keep all objects fixed and allow only the framing to drift.",
+        "video_prompt_en": "Use the still image with a very slow, subtle push-in; keep all objects fixed and allow only the framing to drift.",
+        "motion_prompt": "Subtle Ken Burns push-in and small lateral pan across the stationary lamp and flowers.",
+        "motion_prompt_en": "Subtle Ken Burns push-in and small lateral pan across the stationary lamp and flowers."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_014",
+      "time": "19.38-20.58",
+      "label_probs": {
+        "still_motion": 0.96,
+        "ai_video": 0.04
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The subjects show no independent movement; the image shifts as one rigid plane, matching a still-photo pan/zoom. The faces and fabrics share the synthetic glossy look of the ad."
+      ],
+      "description": "A mother in a cream-and-red sari and a girl in green sit cross-legged with palms together; the frame gently pans/zooms while both remain nearly motionless.",
+      "narrative": {
+        "role": "mood",
+        "point": "A held prayer image deepens the devotional tone before the product close-ups."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "AI-generated still image in vertical format: Indian mother and daughter seated cross-legged in prayer at a flower-decorated home shrine, cream-red and green saris, brass lamps, warm golden light, shallow focus.",
+        "video_prompt": "Keep the mother and girl in a still prayer pose while applying a slow, restrained push-in and slight pan across the composition.",
+        "video_prompt_en": "Keep the mother and girl in a still prayer pose while applying a slow, restrained push-in and slight pan across the composition.",
+        "motion_prompt": "Slow whole-frame push-in with a slight lateral pan; no body movement.",
+        "motion_prompt_en": "Slow whole-frame push-in with a slight lateral pan; no body movement."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_015",
+      "time": "20.58-21.71",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The smoke forms clean decorative loops and maintains an unusually graphic shape; there is no camera-origin detail that would support real footage."
+      ],
+      "description": "Close-up of two incense sticks and a brass diya flame; a luminous white plume winds upward in front of a warm, blurred shrine.",
+      "narrative": {
+        "role": "mood",
+        "point": "The incense plume returns as a visual transition between prayer portraits."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical macro of two dark incense sticks beside a brass diya flame, luminous smoke rising in sculptural ribbons, marigold bokeh, deep warm brown background, cinematic shallow focus.",
+        "video_prompt": "The ember glows while smoke climbs and curls into soft loops; the flame flickers and the camera holds a close, steady composition.",
+        "video_prompt_en": "The ember glows while smoke climbs and curls into soft loops; the flame flickers and the camera holds a close, steady composition.",
+        "motion_prompt": "Smoke curls upward from the incense while the diya flickers; hold a steady close-up.",
+        "motion_prompt_en": "Smoke curls upward from the incense while the diya flickers; hold a steady close-up."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_016",
+      "time": "21.71-22.79",
+      "label_probs": {
+        "still_motion": 0.96,
+        "ai_video": 0.04
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The face, hands and background remain fixed relative to each other; only the entire frame shifts slightly, indicating a still image with pan/zoom."
+      ],
+      "description": "Near-still portrait of the daughter in green with hands joined in prayer and eyes closed; the crop slowly pushes closer.",
+      "narrative": {
+        "role": "mood",
+        "point": "The child's prayer portrait returns the focus to the emotional core of the ad."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "AI-generated still image, vertical close-up of a young Indian girl in a green-and-gold traditional outfit, palms joined in prayer, eyes closed, jewelry and warm amber shrine bokeh, soft glow.",
+        "video_prompt": "Hold the child's prayer portrait as a still image and apply a very slow push-in; keep the hands and expression fixed.",
+        "video_prompt_en": "Hold the child's prayer portrait as a still image and apply a very slow push-in; keep the hands and expression fixed.",
+        "motion_prompt": "Very subtle push-in on the stationary prayer portrait.",
+        "motion_prompt_en": "Very subtle push-in on the stationary prayer portrait."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_017",
+      "time": "22.79-24.12",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "Facial and sari details shift softly between frames while the warm bloom remains extremely controlled; the emotional motion is smooth and slightly idealized."
+      ],
+      "description": "The mother and daughter sit together after praying; they turn toward each other and share a gentle smile, with the altar and lamps in the foreground.",
+      "narrative": {
+        "role": "payoff",
+        "point": "The mother and child exchange a smile, completing the family story."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical medium shot of an Indian mother in a cream-red sari seated beside her daughter in green at a home shrine, both smiling at each other, brass lamp and marigolds in foreground, warm backlight.",
+        "video_prompt": "The mother turns toward the girl; the girl looks up and smiles back. Keep the movement gentle and intimate, with the altar softly glowing in front.",
+        "video_prompt_en": "The mother turns toward the girl; the girl looks up and smiles back. Keep the movement gentle and intimate, with the altar softly glowing in front.",
+        "motion_prompt": "The mother turns her gaze toward the seated girl; the girl looks back and smiles, then both hold the expression.",
+        "motion_prompt_en": "The mother turns her gaze toward the seated girl; the girl looks back and smiles, then both hold the expression."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "joy",
+        "intensity": "low",
+        "face": "smiles down at the child; girl smiles back and looks up",
+        "body": "both seated; mother turns her head toward the girl",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "shot_018",
+      "time": "24.12-26.21",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The package art and small lettering look generated rather than a dependable capture of retail packaging; faces, cloth and smoke share the stylized synthetic finish."
+      ],
+      "description": "A woman in a red-green sari and a girl in purple pray behind a front-facing Ambika Darbar Bathi carton; brass lamps, flowers and incense smoke frame the product.",
+      "narrative": {
+        "role": "info",
+        "point": "The brand pack moves into a clear foreground hero position while the family remains in prayer."
+      },
+      "embedded_assets": [
+        {
+          "kind": "ai_image",
+          "is_real_material": false,
+          "name": "Generated Ambika Darbar Bathi incense carton representation",
+          "note": "Printed carton/logo appears within the generated scene; supply authentic pack artwork or a product photo as a reference for brand-accurate recreation."
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical product hero frame of an Ambika Darbar Bathi incense carton centered in the foreground, mother in a red-green sari and daughter in purple praying softly behind, brass diya, white flowers, warm shrine light, shallow depth of field.",
+        "video_prompt": "The camera slowly pushes toward the carton; the mother and child hold a prayer pose in the background as incense smoke curls beside the pack.",
+        "video_prompt_en": "The camera slowly pushes toward the carton; the mother and child hold a prayer pose in the background as incense smoke curls beside the pack.",
+        "motion_prompt": "Slow push-in toward the front-facing product carton; keep the family softly praying behind and smoke drifting at frame right.",
+        "motion_prompt_en": "Slow push-in toward the front-facing product carton; keep the family softly praying behind and smoke drifting at frame right."
+      },
+      "performance": {
+        "who": "Mother",
+        "emotion": "peaceful",
+        "intensity": "low",
+        "face": "eyes closed; slight smile",
+        "body": "stands behind the child with palms together",
+        "arc": [],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": "",
+        "en": ""
+      },
+      "overlay_text": []
+    },
+    {
+      "id": "shot_019",
+      "time": "26.21-30.08",
+      "label_probs": {
+        "ai_video": 0.92,
+        "live_action": 0.08
+      },
+      "image_source": "ai_image",
+      "evidence": [
+        "The smoke makes clean ornamental loops and the package print is not fully stable/credible as real retail artwork; the foreground-background separation and bloom are strongly synthetic-looking."
+      ],
+      "description": "Final product close-up: the incense carton fills the lower-left foreground, with a diya and flowers below and the mother and child softly blurred behind; smoke curls across the frame.",
+      "narrative": {
+        "role": "payoff",
+        "point": "The ad ends on the product pack with smoke and the family ritual supplying emotional context."
+      },
+      "embedded_assets": [
+        {
+          "kind": "ai_image",
+          "is_real_material": false,
+          "name": "Generated Ambika Darbar Bathi incense carton representation",
+          "note": "Printed carton/logo appears within the generated scene; supply authentic pack artwork or a product photo as a reference for brand-accurate recreation."
+        }
+      ],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Photorealistic AI-generated vertical final pack shot: Ambika Darbar Bathi incense carton in crisp foreground beside a brass diya and white flowers, mother and daughter softly blurred praying behind, sculptural smoke curling upward, warm golden glow.",
+        "video_prompt": "Push slowly toward the carton as the incense smoke curls upward across the frame; keep the mother and daughter softly blurred and still behind it, ending on the package label.",
+        "video_prompt_en": "Push slowly toward the carton as the incense smoke curls upward across the frame; keep the mother and daughter softly blurred and still behind it, ending on the package label.",
+        "motion_prompt": "A gentle push-in toward the carton; smoke rises in smooth curls while the family remains softly blurred in prayer.",
+        "motion_prompt_en": "A gentle push-in toward the carton; smoke rises in smooth curls while the family remains softly blurred in prayer."
+      },
+      "performance": null,
+      "overlay_text": []
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual-camera coverage across one recurring home-shrine setting: wide establishing frames, medium family views and incense/product macros; mostly eye-level with gentle push-ins and occasional close-focus transitions.",
+      "gear_guess": "No physical camera or lens can be inferred because the image content is AI-generated; the simulated look uses shallow depth of field, soft bokeh and a cinematic portrait-lens perspective."
+    },
+    "lighting": {
+      "lighting_overall": "A simulated warm morning interior: diffuse window light from the side/back, amber brass-lamp practicals, soft fill, very low-contrast shadows, strong glow/bloom and warm highlights. The light sources are depicted in the image rather than measured from a real set."
+    },
+    "grade": {
+      "grade_overall": "Consistent golden-amber grade with soft blacks, warm skin, muted browns and marigold orange; pronounced bloom and shallow-focus bokeh."
+    },
+    "editing": {
+      "editing": "19 short shots over about 30 seconds, mostly hard cuts every 1–2 seconds. The edit alternates ritual wides, family reactions, incense-smoke macros and product reveals; three shots are near-still generated images with a subtle pan/zoom."
+    },
+    "format": {
+      "format": "Vertical 9:16, approximately 30 seconds, cinematic devotional product advertisement for incense."
+    }
+  },
+  "story": {
+    "summary": "A warm 30-second devotional ad presents Ambika Darbar Bathi incense through a mother-and-daughter home prayer ritual, using glowing lamps and curling smoke before ending on the product pack.",
+    "hook": "At 0–3 seconds, a quiet shrine scene is followed by a girl entering the room; the family ritual creates an immediate emotional setting before the product appears.",
+    "highlights": [
+      "0–6s: moves from the shrine to the daughter joining her mother, then a blessing; this gives the product a family ritual context before the pack reveal.",
+      "6–13s: shows the carton, lighting the incense and a macro ember-to-smoke transition; the process makes fragrance visible through smoke.",
+      "14–24s: alternates the child’s pleased expression, prayer poses and the mother-child exchange; this supplies the emotional payoff.",
+      "24–30s: places the carton sharply in front of the softly praying family and ends on a slow product push-in for a clear brand close."
+    ]
+  },
+  "cast": {
+    "style": "Photorealistic AI-generated cinematic imagery with softly polished skin and fabric, warm amber practical light, gentle window backlight, shallow depth of field, bokeh and pronounced bloom. Smoke is stylized into smooth decorative ribbons. No genuine camera footage is confirmed.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "Mother",
+        "kind": "person",
+        "look": "Adult Indian woman with dark hair tied back, usually wearing a sari in ivory, green or red-gold tones, small bindi and simple gold jewelry; the generated scenes vary her sari color and some facial details.",
+        "role": "Performs the home puja and introduces the incense product.",
+        "voice": "No on-camera speech confirmed.",
+        "shots": [
+          1,
+          4,
+          5,
+          6,
+          8,
+          9,
+          12,
+          14,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "id": "B",
+        "name": "Daughter",
+        "kind": "person",
+        "look": "Young Indian girl with long dark hair, small bindi and gold earrings; appears in mustard yellow, pale blue, green or purple traditional clothing across vignettes.",
+        "role": "Joins the prayer and provides the emotional reaction.",
+        "voice": "No on-camera speech confirmed.",
+        "shots": [
+          2,
+          4,
+          5,
+          8,
+          9,
+          11,
+          12,
+          14,
+          16,
+          17,
+          18,
+          19
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Warm home prayer room with carved wooden shrine, brass lamps, flower garlands and tall windows.",
+        "when": "Depicted as morning/daylight; exact time is not verifiable.",
+        "look": "Golden side/back window light, brass and marigold accents, incense haze, softly blurred background.",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Ambika Darbar Bathi incense carton",
+        "note": "Visible in shot 5 in hand and as the foreground hero in shots 18–19. The pack imagery/text is generated and should not be treated as verified retail artwork; provide the real package image/logo for an accurate remake.",
+        "shots": [
+          5,
+          18,
+          19
+        ]
+      },
+      {
+        "name": "Incense sticks and brass diya",
+        "note": "Repeated demonstration and atmosphere props, with smoke emphasized in close-ups.",
+        "shots": [
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          13,
+          15,
+          18,
+          19
+        ]
+      },
+      {
+        "name": "Marigold and white flowers",
+        "note": "Puja offerings and product-shot foreground decoration.",
+        "shots": [
+          3,
+          4,
+          8,
+          9,
+          10,
+          13,
+          14,
+          17,
+          18,
+          19
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": false,
+        "what": "False positive: ordinary scene pixels (wall, clothing, flower or face), not a separate sticker or GIF."
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": false,
+        "what": "False positive: ordinary scene pixels (wall, clothing, flower or face), not a separate sticker or GIF."
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": false,
+        "what": "False positive: ordinary scene pixels (wall, clothing, flower or face), not a separate sticker or GIF."
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": false,
+        "what": "False positive: ordinary scene pixels (wall, clothing, flower or face), not a separate sticker or GIF."
+      },
+      {
+        "id": "sticker_05",
+        "is_overlay": false,
+        "what": "False positive: ordinary scene pixels (wall, clothing, flower or face), not a separate sticker or GIF."
+      },
+      {
+        "id": "sticker_06",
+        "is_overlay": false,
+        "what": "False positive: ordinary scene pixels (wall, clothing, flower or face), not a separate sticker or GIF."
+      },
+      {
+        "id": "sticker_07",
+        "is_overlay": false,
+        "what": "False positive: ordinary scene pixels (wall, clothing, flower or face), not a separate sticker or GIF."
+      },
+      {
+        "id": "sticker_08",
+        "is_overlay": false,
+        "what": "False positive: ordinary scene pixels (wall, clothing, flower or face), not a separate sticker or GIF."
+      }
+    ],
+    "text": [
+      {
+        "id": "text_001",
+        "kind": "label"
+      },
+      {
+        "id": "text_002",
+        "kind": "label"
+      },
+      {
+        "id": "text_003",
+        "kind": "label"
+      },
+      {
+        "id": "text_004",
+        "kind": "label"
+      },
+      {
+        "id": "text_005",
+        "kind": "label"
+      },
+      {
+        "id": "text_006",
+        "kind": "label"
+      },
+      {
+        "id": "text_007",
+        "kind": "label"
+      },
+      {
+        "id": "text_008",
+        "kind": "label"
+      },
+      {
+        "id": "text_009",
+        "kind": "label"
+      },
+      {
+        "id": "text_010",
+        "kind": "label"
+      },
+      {
+        "id": "text_011",
+        "kind": "label"
+      }
+    ],
+    "missed": [
+      {
+        "t0": 0.0,
+        "t1": 30.0,
+        "what": "A small white four-point sparkle mark recurs near the lower-right across multiple shots; it reads as a graphic/watermark, but its origin is unknown.",
+        "where": "Near the lower-right edge of the vertical frame."
+      }
+    ]
+  }
+}

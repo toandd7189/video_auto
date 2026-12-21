@@ -1,0 +1,34 @@
+---
+videomd: 1
+part: timeline
+shots: 19
+tokens: 1769
+---
+
+# Timeline
+
+One shot per line: `#<n> start-end (s) | key value | …`. A key ending in `~` is the tools' inference; keys without it are visible on screen or measured directly.
+`story` job in the story and the point · `seen` what is on screen · `act` acting (emotion, strength, face) · `camera` camera move · `overlay` overlays · `made~` how it was made (inferred) · `material~` where the material came from (inferred) · `remake` remake route · `flag` needs a second look
+Full detail for a shot is in `video/shots/<n>.md` (e.g. `video/shots/07.md`).
+
+```videomd-timeline
+#01 0.0-1.5 | story grab attention, An intimate morning prayer ritua… | seen Vertical establishing view of a woman in an ivory sari kneel… | act calm (light) · eyes lowered toward the s… | camera smooth move | overlay static sticker | made~ AI-generated video 75% · runner-up live action 11% | material~ AI-generated | remake AI generation · G1
+#02 1.5-3.0 | story set the scene, The child joins the ritual, estab… | seen A young girl in a mustard-yellow outfit with green trim walk… | act curious (light) · soft smile; gaze turns… | camera smooth move | overlay static sticker | made~ AI-generated video 72% · runner-up live action 11% | material~ AI-generated | remake AI generation · G1
+#03 3.0-4.5 | story set the mood, A detail of the altar reinforces t… | seen Close view of a brass oil lamp and puja offerings on a dark … | camera smooth move | overlay static sticker | made~ AI-generated video 76% · runner-up live action 11% | material~ AI-generated | remake AI generation · G1
+#04 4.5-6.1 | story add information, A tender blessing makes the rit… | seen The mother in an ivory sari smiles at the girl in yellow and… | act tender (light) · gentle smile; eyes on t… | camera smooth move | overlay graphic, static sticker | made~ AI-generated video 75% · runner-up live action 11% | material~ AI-generated | remake AI generation · G1
+#05 6.1-7.2 | story add information, The product enters the story th… | seen The mother holds an Ambika Darbar Bathi incense carton towar… | act calm (light) · eyes lowered toward the p… | camera smooth move | overlay static sticker | made~ AI-generated video 76% · runner-up live action 11% | material~ AI-generated | remake AI generation · G2
+#06 7.2-8.3 | story add information, The ad demonstrates the product… | seen Medium close-up of the mother lighting a black incense stick… | act focused (light) · eyes lowered to the st… | camera smooth move | overlay static sticker | made~ AI-generated video 75% · runner-up live action 11% | material~ AI-generated | remake AI generation · G2
+#07 8.3-10.8 | story set the mood, A macro ember-and-smoke transition… | seen Extreme close-up moves from the mother's profile and a brigh… | camera smooth move | overlay static sticker | made~ AI-generated video 71% · runner-up live action 10% | material~ AI-generated | remake AI generation · G2
+#08 10.8-12.1 | story set the scene, The product is placed inside a sh… | seen The mother and a younger girl stand at the shrine in prayer;… | act peaceful (light) · eyes lowered; faint s… | camera smooth move | overlay static sticker | made~ AI-generated video 76% · runner-up live action 11% | material~ AI-generated | remake AI generation · G2
+#09 12.1-13.3 | story set the mood, A second ritual vignette sustains … | seen A woman in a deep green sari tends incense beside a girl in … | act calm (light) · eyes lowered; relaxed exp… | camera smooth move | overlay static sticker | made~ AI-generated video 75% · runner-up live action 11% | material~ AI-generated | remake AI generation · G3
+#10 13.3-14.9 | story set the mood, A smoke close-up gives the fragran… | seen Close-up of a hand holding several incense sticks over a bra… | camera smooth move | overlay static sticker | made~ AI-generated video 75% · runner-up live action 11% | material~ AI-generated | remake AI generation · G3
+#11 14.9-16.2 | story deliver the conclusion, The child's pleased expr… | seen Close-up of the girl in yellow as she looks upward, closes h… | act joy (light) · gaze lifts; eyelids close;… | camera smooth move | overlay static sticker | made~ AI-generated video 76% · runner-up live action 11% | material~ AI-generated | remake AI generation · G3
+#12 16.2-18.1 | story deliver the conclusion, A shared smile resolves … | seen The mother in green places a hand on the daughter's shoulder… | act affection (light) · mother smiles down; … | camera smooth move | overlay static sticker | made~ AI-generated video 76% · runner-up live action 11% | material~ AI-generated | remake AI generation · G3
+#13 18.1-19.4 | story set the mood, The lamp and flowers provide a qui… | seen A brass diya centered among orange and white flowers on the … | camera whole-frame zoom / pan | overlay static sticker | made~ still image + pan/zoom 88% · runner-up AI-generated video 5% | material~ AI-generated | remake local ffmpeg move
+#14 19.4-20.6 | story set the mood, A held prayer image deepens the de… | seen A mother in a cream-and-red sari and a girl in green sit cro… | camera whole-frame zoom / pan | overlay graphic, static sticker | made~ still image + pan/zoom 86% · runner-up AI-generated video 6% | material~ AI-generated | remake local ffmpeg move
+#15 20.6-21.7 | story set the mood, The incense plume returns as a vis… | seen Close-up of two incense sticks and a brass diya flame; a lum… | camera static (subject moves) | overlay graphic, static sticker | made~ AI-generated video 74% · runner-up live action 11% | material~ AI-generated | remake AI generation · G4
+#16 21.7-22.8 | story set the mood, The child's prayer portrait return… | seen Near-still portrait of the daughter in green with hands join… | camera whole-frame zoom / pan | overlay static sticker | made~ still image + pan/zoom 85% · runner-up AI-generated video 7% | material~ AI-generated | remake local ffmpeg move
+#17 22.8-24.1 | story deliver the conclusion, The mother and child exc… | seen The mother and daughter sit together after praying; they tur… | act joy (light) · smiles down at the child; … | camera smooth move | overlay static sticker | made~ AI-generated video 77% · runner-up live action 11% | material~ AI-generated | remake AI generation · G4
+#18 24.1-26.2 | story add information, The brand pack moves into a cle… | seen A woman in a red-green sari and a girl in purple pray behind… | act peaceful (light) · eyes closed; slight s… | camera smooth move | overlay static sticker | made~ AI-generated video 76% · runner-up live action 11% | material~ AI-generated | remake AI generation · G4
+#19 26.2-30.1 | story deliver the conclusion, The ad ends on the produ… | seen Final product close-up: the incense carton fills the lower-l… | camera smooth move | overlay static sticker | made~ AI-generated video 76% · runner-up live action 11% | material~ AI-generated | remake AI generation · G4
+```

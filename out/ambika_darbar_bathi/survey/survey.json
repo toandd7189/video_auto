@@ -1,0 +1,48 @@
+{
+  "version": 4,
+  "source": {
+    "path": "Ambika Darbar Bathi 🪔 ｜ Divine Fragrance for Every Morning ｜ Cinematic AI Ad [w2C7taWeyCY].webm",
+    "duration": 30.128,
+    "size": [
+      720,
+      1280
+    ],
+    "fps": 24.0
+  },
+  "rounds": [
+    [
+      "overview"
+    ]
+  ],
+  "shots_estimate": {
+    "answer": 20,
+    "range": [
+      17,
+      24
+    ]
+  },
+  "detail": [
+    "kf_01",
+    "kf_02"
+  ],
+  "detail_for": [
+    37,
+    73,
+    109,
+    146,
+    172,
+    200,
+    259,
+    290,
+    320,
+    357,
+    388,
+    435,
+    465,
+    494,
+    521,
+    547,
+    579,
+    629
+  ]
+}

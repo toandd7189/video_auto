@@ -1,0 +1,6 @@
+{
+  "look": "ai_video .9",
+  "shots": {
+    "shot_019": {"frames": {"00": "first", "04": "beat", "09": "last"}}
+  }
+}

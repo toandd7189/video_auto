@@ -1,0 +1,11 @@
+{
+  "look": "ai_video .9",
+  "shots": {
+    "shot_001": {"frames": {"00": "first", "05": "last"}},
+    "shot_004": {"frames": {"00": "first", "04": "last"}},
+    "shot_007": {"frames": {"00": "first", "02": "framing", "03": "transition_mid", "06": "last"}, "missing": ["03-04"]},
+    "shot_010": {"frames": {"00": "first", "01": "last", "02": "enter"}, "missing": ["01-02"]},
+    "shot_012": {"frames": {"00": "first", "03": "extreme", "06": "last"}},
+    "shot_018": {"frames": {"00": "first", "04": "framing", "08": "last"}}
+  }
+}
