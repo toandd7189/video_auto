@@ -80,22 +80,29 @@
 <li><a href="#thong-tin-can-co-e-chot-bao-gia-tongvideo">Thông tin cần có để chốt báo giá tổng/video</a></li>
 </ul>
 </li>
+<li><a href="#9-ra-soat-lua-chon-cong-cu-cho-tung-cong-oan">9. Rà soát lựa chọn công cụ cho từng công đoạn</a><ul>
+<li><a href="#pa1-saas-so-sanh-ltx-studio-voi-invideo-va-creatify">PA1 — SaaS: so sánh LTX Studio với InVideo và Creatify</a></li>
+<li><a href="#pa2-api-tren-may-ubuntu-hien-co">PA2 — API trên máy Ubuntu hiện có</a></li>
+<li><a href="#pa3-gpu-thue-va-dien-vien-3d-co-inh">PA3 — GPU thuê và diễn viên 3D cố định</a></li>
+<li><a href="#cong-chot-cong-cu-sau-nghien-cuu">Cổng chốt công cụ sau nghiên cứu</a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
 </div>
 </aside>
     <main id="top"><h1 id="thiet-ke-quy-trinh-tu-ong-hoa-video-quang-cao-ba-phuong-an">Thiết kế quy trình tự động hóa video quảng cáo — ba phương án<a class="headerlink" href="#thiet-ke-quy-trinh-tu-ong-hoa-video-quang-cao-ba-phuong-an" title="Permanent link">&para;</a></h1>
-<p><strong>Phiên bản:</strong> 1.0 · <strong>Ngày đối chiếu nguồn và giá:</strong> 22/12/2026 · <strong>Trạng thái:</strong> thiết kế để thẩm định, chưa triển khai</p>
+<p><strong>Phiên bản:</strong> 1.2 · <strong>Ngày đối chiếu nguồn và giá:</strong> 22/12/2026 · <strong>Trạng thái:</strong> thiết kế để thẩm định, chưa triển khai</p>
 <h2 id="1-muc-tieu-du-lieu-a-biet-va-gioi-han">1. Mục tiêu, dữ liệu đã biết và giới hạn<a class="headerlink" href="#1-muc-tieu-du-lieu-a-biet-va-gioi-han" title="Permanent link">&para;</a></h2>
-<p>Hệ thống nhận kịch bản bất kỳ, ảnh sản phẩm và thư viện diễn viên số; tạo <strong>bản nháp để người phụ trách duyệt</strong>, không tự xuất bản. Mọi <strong>cảnh nguồn đưa vào timeline và file nháp</strong> phải là <strong>1080×1920, 9:16</strong>. Cảnh 720p rồi upscale không đạt yêu cầu này. Nhân vật tái xuất hiện trong nhiều video phải giữ cùng danh tính khuôn mặt và giọng. Mỹ thuật hướng tới người giống thật và chất phim điện ảnh.</p>
+<p>Hệ thống có <strong>hai nhánh đầu vào</strong>: (A) kịch bản đã có + ảnh sản phẩm + brand guideline; hoặc (B) chỉ ảnh sản phẩm + brand guideline. Nhánh A coi brief đã hoàn thành, không đề xuất lại brief; hệ thống kiểm kịch bản rồi dựng. Nhánh B đề xuất brief để người phụ trách duyệt, sau đó tự viết kịch bản và dựng. Cả hai tạo <strong>bản nháp để người phụ trách duyệt</strong>, không tự xuất bản. Mọi <strong>cảnh nguồn đưa vào timeline và file nháp</strong> phải là <strong>1080×1920, 9:16</strong>. Cảnh 720p rồi upscale không đạt yêu cầu này. Mỗi diễn viên số đã tạo phải giữ cùng danh tính khuôn mặt và giọng trong mọi video tái sử dụng diễn viên đó. Mỹ thuật hướng tới người giống thật và chất phim điện ảnh.</p>
 <p>Máy điều phối hiện có: Ubuntu 24.04.5, AMD Ryzen 9 9900X (12 nhân/24 luồng), khoảng 32GB RAM, 850GB SSD còn trống, GPU tích hợp AMD. <strong>Không tính phương án mua hoặc lắp GPU.</strong> Máy này phù hợp điều phối, lưu tài sản, FFmpeg và kiểm tra; các tác vụ tạo hình nặng dùng SaaS/API hoặc GPU thuê.</p>
-<p>Ví dụ kiểm tra thiết kế: <a href="../products/khoi-lam-nhang-cung-dinh/script/kich-ban-quang-cao-tet-30s.md">kịch bản 30 giây, 19 cảnh</a> và <a href="../products/khoi-lam-nhang-cung-dinh/assets/">7 PNG sản phẩm</a>. Ba vai là bà, mẹ, bé gái 8–10 tuổi; <strong>giữ nguyên bé và lời thoại</strong>. Một diễn viên lồng tiếng trưởng thành có thể diễn giọng bé. Các ảnh sản phẩm hiện đều <strong>1254×1254</strong>. Chúng là tài sản để ghép vào cảnh 1080×1920, không phải cảnh nguồn 9:16. Không được yêu cầu model vẽ lại logo, chữ hoặc bao bì; nếu cần phóng hộp quá kích thước hữu dụng của PNG thì phải xin ảnh sản phẩm lớn hơn.</p>
+<p>Ví dụ kiểm tra thiết kế: <a href="../products/khoi-lam-nhang-cung-dinh/script/kich-ban-quang-cao-tet-30s.md">kịch bản 30 giây, 19 cảnh</a> và <a href="../products/khoi-lam-nhang-cung-dinh/assets/">7 PNG sản phẩm</a>. Video mẫu dùng ba vai bà, mẹ, bé gái 8–10 tuổi; <strong>chỉ riêng video mẫu này phải giữ nguyên vai bé và lời thoại của kịch bản đã có</strong>. Một diễn viên lồng tiếng trưởng thành có thể diễn giọng bé. Các ảnh sản phẩm hiện đều <strong>1254×1254</strong>. Chúng là tài sản để ghép vào cảnh 1080×1920, không phải cảnh nguồn 9:16. Không được yêu cầu model vẽ lại logo, chữ hoặc bao bì; nếu cần phóng hộp quá kích thước hữu dụng của PNG thì phải xin ảnh sản phẩm lớn hơn. <strong>Chưa có brand guideline thực tế được cung cấp</strong>, nên phần nhánh B dưới đây là thiết kế quy trình, chưa phải brief Khói Lam.</p>
 <p><strong>Ranh giới kỹ thuật:</strong> model tạo sinh dùng ảnh tham chiếu/LoRA có thể đổi chi tiết mặt hoặc giọng giữa các lần tạo. Chỉ cùng một mesh/rig 3D cố định và cùng bản thu/diễn viên giọng cố định mới khóa được <em>tài sản danh tính</em> theo cấu trúc. Chất lượng diễn xuất, ánh sáng và lip sync vẫn phải kiểm. Phương án 1–2 là ứng viên cần thử nghiệm danh tính; phương án 3 có đường khóa mặt rõ nhất.</p>
 <h3 id="nhung-ieu-chua-uoc-quyet-inh">Những điều chưa được quyết định<a class="headerlink" href="#nhung-ieu-chua-uoc-quyet-inh" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Số video mỗi tháng và mức ngân sách nhân sự; vì vậy chi phí dựng diễn viên, diễn viên lồng tiếng, họa sĩ, nhạc và kiểm duyệt được để thành biến riêng, không tự điền số.</li>
-<li>Danh tính, tạo hình, trang phục chuẩn của ba diễn viên số và giọng trưởng thành cần được duyệt trước khi trở thành tài sản dùng lại.</li>
+<li>Danh tính, tạo hình, trang phục chuẩn và giọng của từng diễn viên số mới cần được duyệt trước khi trở thành tài sản dùng lại; thư viện có thể mở rộng qua nhiều video.</li>
 <li>Chính sách nhà cung cấp đối với nhân vật bé gái hư cấu, giống người thật phải được thử trên một cảnh hợp lệ trước khi ràng buộc cả quy trình vào nhà cung cấp đó.</li>
 <li>Chưa có bằng chứng công khai đủ để khẳng định LTX Studio có API điều khiển toàn bộ project hoặc xuất mọi clip 1080×1920 trên gói cụ thể. Phương án 1 có cổng kiểm chứng riêng.</li>
 </ul>
@@ -107,6 +114,7 @@
 <li>Ảnh hộp thật được ghép sau bước tạo cảnh; mặt hộp phải đọc được trong cảnh 5, 18, 19; hộp chỉ ở bàn phụ, không đặt lên bàn thờ.</li>
 <li>Cảnh châm hương chỉ có người lớn cầm lửa; bé ở ngoài tầm lửa. Không thêm tuyên bố sản phẩm chưa được xác thực.</li>
 <li>Bản nháp gồm MP4, manifest phiên bản tài sản, báo cáo chi phí, báo cáo QA và danh sách điểm cần người duyệt. Chỉ chuyển trạng thái sang “đã duyệt” sau thao tác của người phụ trách.</li>
+<li>Ở nhánh B, chỉ chạy bước viết kịch bản sau khi brief được người phụ trách duyệt. Kịch bản tự viết phải bám brief được duyệt, có thời lượng/thoại khả thi và không thêm claim không có nguồn. Ở nhánh A, giữ nguyên kịch bản đã có; mâu thuẫn với guideline hoặc thiếu dữ kiện bắt buộc phải báo người phụ trách trước khi dựng.</li>
 </ol>
 <p>Lệnh kiểm tra cuối mỗi cảnh: </p>
 <pre><code class="language-bash">ffprobe -v error -select_streams v:0 \
@@ -114,7 +122,7 @@
   -of default=noprint_wrappers=1 shot_001.mp4
 </code></pre>
 <h2 id="3-kien-truc-du-lieu-va-phan-cong-agentsubagent-chung">3. Kiến trúc dữ liệu và phân công agent/subagent chung<a class="headerlink" href="#3-kien-truc-du-lieu-va-phan-cong-agentsubagent-chung" title="Permanent link">&para;</a></h2>
-<p>Đây là <strong>các vai trò trong quy trình đề xuất</strong>, không phải các agent đang được chạy trong dự án này.</p>
+<p>Đây là <strong>các vai trò trong quy trình đề xuất</strong>, không phải các agent đang được chạy trong dự án này. “Skill/SOP” bên dưới là prompt, schema và checklist dự kiến được quản lý phiên bản khi triển khai; <strong>chưa có skill tự động nào được cài đặt</strong> cho pipeline Linux. Các plugin/skill của phiên chat không mặc nhiên là thành phần chạy không giám sát trên máy chủ.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -128,20 +136,32 @@
 <tr>
 <td>Nhận việc</td>
 <td>Producer/Orchestrator</td>
-<td>Kịch bản, thư mục sản phẩm, yêu cầu phát hành → job_id, giới hạn chi phí, hàng đợi</td>
-<td>Thiếu quyền dùng tài sản</td>
+<td>Kịch bản nếu có, thư mục sản phẩm, guideline → job_id, nhánh A/B, giới hạn chi phí</td>
+<td>Thiếu tài sản hoặc quyền dùng</td>
 </tr>
 <tr>
-<td>Phân tích</td>
-<td>Script &amp; Timing</td>
-<td>Văn bản → scene manifest: vai, thoại, đạo cụ, thời gian, loại cảnh</td>
+<td>Trích xuất thương hiệu</td>
+<td>Brand/Product agent</td>
+<td>Ảnh, guideline → brand_spec có nguồn, product_facts, claim_allowlist và điều chưa biết</td>
+<td>Dữ kiện/claim không có nguồn hoặc guideline mâu thuẫn</td>
+</tr>
+<tr>
+<td>Đề xuất brief (chỉ B)</td>
+<td>Brief agent</td>
+<td>brand_spec, product_facts → brief_proposal với mục cần quyết định</td>
+<td>Chưa có người duyệt brief</td>
+</tr>
+<tr>
+<td>Viết kịch bản (chỉ B)</td>
+<td>Scriptwriter agent</td>
+<td>approved_brief → kịch bản mới, lời thoại, thời lượng, shot intent</td>
+<td>Claim sai, thiếu thời lượng, vượt brief</td>
+</tr>
+<tr>
+<td>Phân tích kịch bản (A/B)</td>
+<td>Script &amp; Timing agent</td>
+<td>Kịch bản đã có hoặc mới viết → scene manifest: vai, thoại, đạo cụ, thời gian, loại cảnh</td>
 <td>Thoại không vừa slot, cảnh mơ hồ</td>
-</tr>
-<tr>
-<td>Kiểm tài sản</td>
-<td>Brand/Product</td>
-<td>PNG, logo, màu, phát biểu sản phẩm → registry và vùng cần ghép chính xác</td>
-<td>Thiếu ảnh đủ nét/thiếu xác nhận claim</td>
 </tr>
 <tr>
 <td>Diễn viên</td>
@@ -185,9 +205,13 @@
 <pre><code class="language-text">catalog/
   characters/&lt;character_id&gt;/&lt;version&gt;/  # ảnh chuẩn, mesh/rig nếu có, trang phục, quyền dùng
   voices/&lt;voice_id&gt;/                     # bản thu mẫu, điều khoản sử dụng, người biểu diễn
-  products/&lt;product_id&gt;/                 # PNG gốc + checksum + mô tả chữ được phép
+  products/&lt;product_id&gt;/                 # PNG gốc + checksum + product_facts có nguồn
+  brands/&lt;brand_id&gt;/&lt;version&gt;/           # guideline gốc, brand_spec, claim_allowlist
 jobs/&lt;job_id&gt;/
-  source-script.md
+  input.json                             # nhánh A/B, nguồn ảnh/guideline, yêu cầu đã chốt
+  brief-proposal.json                    # chỉ nhánh B; chưa duyệt thì không chạy tiếp
+  approved-brief.json                    # chỉ nhánh B; người duyệt và thời điểm duyệt
+  source-script.md                       # nhánh A: nguyên bản; nhánh B: kịch bản tự viết
   manifest.json                          # kịch bản đã tách, model, seed, bản tài sản, chi phí
   audio/
   plates/
@@ -195,10 +219,11 @@ jobs/&lt;job_id&gt;/
   qa.json
   draft-1080x1920.mp4
 </code></pre>
-<p>Mỗi scene manifest cần ít nhất: scene_id, thời gian, lời thoại nguyên văn, speaker_id, character_ids, product_asset_ids, frame_type, camera, required_resolution, tool_route, reference_version, attempt, chi phí và trạng thái QA. Producer không cho job tạo video chạy nếu scene chưa qua kiểm tra thời gian hoặc thiếu tài sản danh tính bắt buộc. Retry dùng cùng manifest và khóa tài sản, có giới hạn lượt để tránh tăng chi phí vô hạn.</p>
-<p><strong>Quy trình âm thanh trước:</strong> thu/nhập bản thoại, đo độ dài, dựng animatic thô, rồi khóa các mốc lời. Với kịch bản bất kỳ, nếu một hành động hoặc câu thoại không vừa thời gian, agent tạo phiếu điều chỉnh nhịp để người phụ trách duyệt. Không tự viết lại thoại.</p>
-<p><strong>Quy trình danh tính:</strong> tạo ba cá thể số gốc, duyệt ảnh trước/nghiêng/ba phần tư, vóc dáng, tóc, phục trang và giọng theo role_id; lưu checksum, version và quyền sử dụng. Thay áo hoặc ánh sáng là biến thể của cùng character_id, không tạo lại mặt. Phương án 3 lưu cả mesh/rig; phương án 1–2 chỉ có tham chiếu ảnh nên phải dùng QA và có thể không đạt ngưỡng danh tính nghiêm ngặt.</p>
-<p><strong>Cách tính đủ chi phí:</strong> video đầu tiên = tạo cast + tạo bối cảnh + quyền/thu giọng + nhạc + tạo/render cảnh + dựng/QA + phí nền tảng. Video sau chỉ được bỏ hoặc phân bổ phần tài sản thực sự tái sử dụng; kịch bản mới vẫn có thể phát sinh bối cảnh, hành động và lời thoại mới. Không lấy phí model vài USD làm “giá sản xuất một video”.</p>
+<p><code>brand_spec</code> cần lưu quy tắc cứng/mềm, claim được phép, tài sản gốc, phiên bản guideline và dẫn chiếu trang/ảnh. <code>brief_proposal</code> phải tách rõ dữ kiện đã xác nhận, ý tưởng đề xuất và thông tin còn thiếu; người dùng được sửa trước khi duyệt. Với guideline PDF, <a href="https://developers.openai.com/api/docs/guides/file-inputs">OpenAI File Inputs</a> có thể chuyển cả chữ và ảnh trang vào model; định dạng khác cần parser phù hợp và kiểm hình ảnh nhúng. Kết quả <a href="https://developers.openai.com/api/docs/guides/structured-outputs">Structured Outputs</a> đúng schema vẫn cần bộ kiểm business rule và người duyệt.</p>
+<p>Mỗi scene manifest cần ít nhất: scene_id, thời gian, lời thoại nguyên văn, speaker_id, character_ids, voice_ids, product_asset_ids, frame_type, camera, required_resolution, tool_route, reference_version, attempt, chi phí và trạng thái QA. Producer không cho job tạo video chạy nếu scene chưa qua kiểm tra thời gian hoặc thiếu tài sản danh tính bắt buộc. Retry dùng cùng manifest và khóa tài sản, có giới hạn lượt để tránh tăng chi phí vô hạn.</p>
+<p><strong>Quy trình âm thanh trước:</strong> thu/nhập bản thoại, đo độ dài, dựng animatic thô, rồi khóa các mốc lời. Với nhánh A, nếu một hành động hoặc câu thoại không vừa thời gian, agent tạo phiếu điều chỉnh nhịp để người phụ trách duyệt, không tự viết lại thoại. Với nhánh B, Scriptwriter được sửa bản tự viết trong phạm vi brief đã duyệt trước khi tạo hình; mâu thuẫn không giải được phải hỏi người duyệt.</p>
+<p><strong>Quy trình danh tính:</strong> tạo từng cá thể số gốc, duyệt ảnh trước/nghiêng/ba phần tư, vóc dáng, tóc, phục trang và giọng; gán <code>character_id</code> và <code>voice_id</code>, lưu checksum, version và quyền sử dụng. Mọi vai tái sử dụng đều lấy lại cùng hai ID. Thay áo hoặc ánh sáng là biến thể của cùng <code>character_id</code>, không tạo lại mặt. Phương án 3 lưu cả mesh/rig; phương án 1–2 chỉ có tham chiếu ảnh nên phải dùng QA và có thể không đạt ngưỡng danh tính nghiêm ngặt.</p>
+<p><strong>Cách tính đủ chi phí:</strong> video đầu tiên = onboarding guideline + brief/viết kịch bản nếu thuộc nhánh B + tạo cast + tạo bối cảnh + quyền/thu giọng + nhạc + tạo/render cảnh + dựng/QA + phí nền tảng. Video sau chỉ được bỏ hoặc phân bổ phần tài sản thực sự tái sử dụng; kịch bản mới vẫn có thể phát sinh bối cảnh, hành động và lời thoại mới. Không lấy phí model vài USD làm “giá sản xuất một video”.</p>
 <h2 id="4-bang-so-sanh-nhanh">4. Bảng so sánh nhanh<a class="headerlink" href="#4-bang-so-sanh-nhanh" title="Permanent link">&para;</a></h2>
 <div class="table-wrap"><table>
 <thead>
@@ -215,6 +240,12 @@ jobs/&lt;job_id&gt;/
 <td>Bộ dựng SaaS có sẵn, thao tác qua UI</td>
 <td>Tự động hóa API trên máy Ubuntu hiện có</td>
 <td>Tự điều phối, tự chạy model và 3D trên GPU thuê</td>
+</tr>
+<tr>
+<td>Brief và kịch bản</td>
+<td>LLM/n8n bên ngoài Studio; nhập kịch bản vào Storyboard</td>
+<td>n8n + LLM tạo brief, chờ duyệt, viết kịch bản</td>
+<td>n8n + LLM như PA2; chuyển kịch bản thành kế hoạch render 3D</td>
 </tr>
 <tr>
 <td>Độ tự động tới bản nháp</td>
@@ -260,34 +291,140 @@ jobs/&lt;job_id&gt;/
 </tr>
 </tbody>
 </table></div>
-<p>Không có quy trình cộng đồng nào được xác minh là đáp ứng đồng thời <strong>kịch bản bất kỳ + phim điện ảnh + bé giống thật + danh tính tuyệt đối + mọi cảnh 1080×1920 + tự động không giám sát</strong>. Phương án 1 dùng bộ dựng khép kín nổi bật; phương án 2 tái dùng <a href="https://n8n.io/workflows/3121-ai-powered-short-form-video-generator-with-openai-flux-kling-and-elevenlabs/">template n8n có sẵn</a> và thay các node chưa phù hợp; phương án 3 tái dùng <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a>, <a href="https://www.blender.org/">Blender</a> và workflow model đã công bố thay vì tạo engine mới.</p>
+<p>Chưa có quy trình cộng đồng nào được <strong>kiểm chứng trong dự án này</strong> là đáp ứng đồng thời kịch bản linh hoạt, chất phim điện ảnh, danh tính mọi diễn viên xuyên video, mọi cảnh nguồn 1080×1920 và tự động đến bản nháp. Phương án 1 dùng bộ dựng SaaS; phương án 2 tái dùng <a href="https://n8n.io/workflows/3121-ai-powered-short-form-video-generator-with-openai-flux-kling-and-elevenlabs/">template n8n có sẵn</a> và thay các node chưa phù hợp; phương án 3 tái dùng <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a>, <a href="https://www.blender.org/">Blender</a> và workflow model đã công bố. <a href="https://invideo.io/make/ai-ad-films/">InVideo Agent Two</a> là ứng viên SaaS mới cho bài thử PA1 vì công bố hỗ trợ brand book, sản phẩm, kịch bản và dựng nhiều cảnh; chưa được đưa vào kiến trúc chuẩn hoặc kiểm chứng các điều kiện cứng.</p>
 <h2 id="5-pa1-ltx-studio-flows-bo-dung-co-san-co-cong-xac-minh">5. PA1 — LTX Studio + Flows: bộ dựng có sẵn, có cổng xác minh<a class="headerlink" href="#5-pa1-ltx-studio-flows-bo-dung-co-san-co-cong-xac-minh" title="Permanent link">&para;</a></h2>
 <h3 id="cong-cu-dich-vu-tai-khoan">Công cụ, dịch vụ, tài khoản<a class="headerlink" href="#cong-cu-dich-vu-tai-khoan" title="Permanent link">&para;</a></h3>
 <ul>
 <li><a href="https://ltx.io/studio/pricing">LTX Studio</a> gói Standard trở lên để dùng thương mại, Storyboard, Elements và Flows. Standard niêm yết <strong>$35/tháng, 28.000 credits/tháng</strong> tại ngày kiểm tra. Tài khoản Studio <strong>khác</strong> tài khoản <a href="https://help.ltx.io/hc/en-us/articles/32477894635410-What-is-the-LTX-API-and-how-do-I-get-started">LTX API</a>; mua Studio không kèm credit API.</li>
-<li><a href="https://help.ltx.io/hc/en-us/articles/33578393195922-Introduction-to-Elements">Elements</a> cho ba nhân vật, bối cảnh, màu và đạo cụ. Tài liệu gợi ý 3–5 ảnh nhiều góc cho mỗi nhân vật; Elements nằm trong từng project, trừ Brand Kit Enterprise.</li>
-<li>FFmpeg/ffprobe trên Ubuntu để kiểm kích thước, ghép PNG sản phẩm, kiểm âm thanh và tạo báo cáo kỹ thuật. Có thể dùng editor trong Studio cho dựng nháp, nhưng vẫn cần kiểm file tải xuống.</li>
+<li><a href="https://help.ltx.io/hc/en-us/articles/33578393195922-Introduction-to-Elements">Elements</a> cho từng diễn viên dùng lại, bối cảnh, màu và đạo cụ. Tài liệu gợi ý 3–5 ảnh nhiều góc cho mỗi nhân vật; Elements nằm trong từng project, trừ Brand Kit Enterprise.</li>
+<li><a href="https://github.com/n8n-io/n8n">n8n self-host</a> + <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/">Wait node</a> + <a href="https://developers.openai.com/api/docs/guides/structured-outputs">OpenAI Responses API</a>, hoặc LLM khác có JSON Schema, phụ trách trích xuất guideline, đề xuất/duyệt brief và viết kịch bản <strong>trước khi nhập Studio</strong>. Phần này là lớp bổ sung; Studio chưa được xác minh có API project để nhận toàn bộ kết quả tự động.</li>
+<li>FFmpeg/ffprobe trên Ubuntu để kiểm kích thước, ghép PNG sản phẩm, kiểm âm thanh và tạo báo cáo kỹ thuật. Có thể dùng editor trong Studio cho dựng nháp, nhưng vẫn cần kiểm file tải xuống. <a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a> là ứng viên đối chiếu lời tiếng Việt; <a href="https://docs.aws.amazon.com/rekognition/latest/dg/faces-comparefaces.html">Amazon Rekognition CompareFaces</a> và <a href="https://github.com/speechbrain/speechbrain">SpeechBrain</a> là ứng viên sàng lọc sai mặt/giọng, chưa được hiệu chuẩn trên diễn viên số của dự án.</li>
 <li>Ổ catalog trên máy Ubuntu để lưu ảnh chuẩn và giọng WAV, không phụ thuộc bản sao trong từng project Studio.</li>
 </ul>
 <h3 id="setup-mot-lan">Setup một lần<a class="headerlink" href="#setup-mot-lan" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Mở tài khoản Studio có quyền dùng thương mại, kiểm điều khoản nội dung cho nhân vật bé gái hư cấu giống người thật bằng một cảnh thử hợp lệ.</li>
-<li>Tạo character bible cho bà, mẹ, bé: cá thể số gốc, ít nhất 3–5 ảnh nhiều góc, trang phục chuẩn, giọng vai và mã version. Duyệt tài sản trước khi tạo bất kỳ video nào.</li>
+<li>Mở tài khoản Studio có quyền dùng thương mại; kiểm điều khoản của nhà cung cấp cho các loại vai cần dùng bằng cảnh thử hợp lệ.</li>
+<li>Tạo thư viện diễn viên mở rộng: mỗi cá thể số gốc có 3–5 ảnh nhiều góc, trang phục chuẩn, <code>character_id</code>, <code>voice_id</code> và mã version. Duyệt tài sản trước khi dùng trong video. Ba vai của Khói Lam là ba mục đầu tiên nếu chạy video mẫu.</li>
 <li>Tạo project mẫu 9:16, thêm Character/Location/Style Elements và một Flow chuẩn: script → storyboard → still có Elements → image-to-video → timeline. <strong>Elements không được tag trực tiếp vào text-to-video</strong>; phải đi qua still rồi image-to-video. <a href="https://help.ltx.io/hc/en-us/articles/33578393195922-Introduction-to-Elements">Tài liệu Elements</a>.</li>
 <li>Chạy một cảnh thử có mặt bé và một cảnh packshot; tải clip nguồn, chạy ffprobe xác nhận 1080×1920 và kiểm chính sách nội dung/giọng. Nếu không đạt, PA1 không vượt cổng triển khai.</li>
 <li>Định nghĩa cách tải clip gốc và export project; ghi lượng credit thực tế từ tài khoản Studio. Chưa có cơ sở để quy đổi credits công khai thành giá cho 19 cảnh.</li>
+<li>Cài n8n + LLM cho giai đoạn tiền kỳ; định nghĩa schema <code>brand_spec</code>, <code>brief_proposal</code>, <code>approved_brief</code>, <code>script</code>, bộ kiểm claim/timecode và form duyệt brief. Khóa chi tiêu video khi brief nhánh B chưa được duyệt. Nếu định dạng guideline khác PDF, chọn parser tương ứng rồi kiểm bằng người ở pilot.</li>
 </ol>
 <h3 id="chay-moi-video">Chạy mỗi video<a class="headerlink" href="#chay-moi-video" title="Permanent link">&para;</a></h3>
-<ol>
-<li>Script agent đưa kịch bản vào Storyboard, phân vai, đánh dấu cảnh sản phẩm, kiểm thời lượng lời nói.</li>
-<li>Cast agent nhập lại đúng bộ Elements/version nếu mở project mới; không để Studio tự tạo cá thể mới cho vai cũ.</li>
-<li>Audio agent đưa WAV diễn viên đã duyệt vào timeline; có thể dùng giọng gắn với Element để phác thảo nhưng phải nghe đối chiếu.</li>
-<li>Flow sinh still từng cảnh ở bố cục 9:16; duyệt still có mặt, tay và đạo cụ; chạy image-to-video với cấu hình 1080×1920 đã được thử thành công. Không nhận clip 720p.</li>
-<li>Product agent ghép PNG thật trên bàn phụ/end card; cảnh có hộp không được lấy bao bì do AI tự vẽ làm bản cuối.</li>
-<li>Editor cắt theo mốc âm thanh, xuất nháp; QA agent kiểm video tổng, từng clip nguồn và mặt/giọng; gửi link/tệp để người duyệt ghi nhận sửa theo cảnh.</li>
-</ol>
+<p>Sơ đồ sau thể hiện <strong>tự động hóa tiền kỳ</strong> và điểm giao sang Studio. <code>P</code> là bước tiền kỳ, <code>H</code> là cổng người duyệt, <code>V</code> là bước dựng; bảng ngay dưới chỉ rõ agent, công cụ/plugin và skill/SOP đề xuất cho <strong>từng bước</strong>.</p>
+<pre><code class="language-text">[P1 Producer · n8n nhận ảnh/guideline/kịch bản nếu có]
+                         ↓
+[P2 Brand agent · parser + LLM tạo brand_spec có nguồn]
+                         ↓
+             ┌─ Có kịch bản ─→ [P3 Script QA · kiểm kịch bản gốc] ─┐
+             │                                                    │
+             └─ Chỉ ảnh + guideline → [P4 Brief agent · đề xuất]  │
+                                          ↓                       │
+                                   [H1 Người dùng duyệt brief]    │
+                                          ↓                       │
+                                   [P5 Scriptwriter · viết mới] ──┘
+                                                               ↓
+                 [P6 Script QA · claim, nhịp thoại, dự toán] → [V1 Cast agent · Elements]
+                                                               ↓
+              [V2 Storyboard · LTX Studio] → [V3 Still/I2V · LTX Flows]
+                                                               ↓
+              [V4 Editor/Product · Studio + PNG gốc] → [V5 QA · ffprobe + kiểm mặt/giọng]
+                                                               ↓
+                                        [H2 Người dùng duyệt bản nháp]
+</code></pre>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bước</th>
+<th>Agent/người chịu trách nhiệm</th>
+<th>Công cụ hoặc plugin thực thi</th>
+<th>Skill/SOP cần cấu hình; đầu ra/cổng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Producer agent</td>
+<td>n8n Form/Webhook hoặc folder trigger</td>
+<td><code>intake-routing</code>: xác định nhánh A/B, job ID, quyền tài sản</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Brand/Product agent</td>
+<td>Parser theo định dạng; OpenAI File Inputs/Responses hoặc LLM tương đương</td>
+<td><code>brand-extraction</code>: brand_spec, product_facts, nguồn từng claim; thiếu dữ kiện thì đánh dấu chưa rõ</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Script QA agent</td>
+<td>Responses Structured Outputs + validator mã</td>
+<td><code>script-preservation</code>: giữ nguyên thoại nhánh A, báo mâu thuẫn; không viết lại brief</td>
+</tr>
+<tr>
+<td>P4</td>
+<td>Brief agent</td>
+<td>Responses Structured Outputs qua n8n</td>
+<td><code>brief-proposal</code>: mục tiêu/khán giả/thông điệp/CTA là đề xuất có nhãn, không tự chốt</td>
+</tr>
+<tr>
+<td>H1</td>
+<td>Người dùng</td>
+<td>n8n Wait on Form/Webhook có xác thực</td>
+<td>Duyệt hoặc sửa brief; từ chối thì quay lại P4; không cấp lệnh tạo video khi chưa duyệt</td>
+</tr>
+<tr>
+<td>P5</td>
+<td>Scriptwriter agent</td>
+<td>Responses Structured Outputs qua n8n</td>
+<td><code>script-drafting</code>: viết kịch bản mới bám approved_brief, có cảnh/thoại/timecode</td>
+</tr>
+<tr>
+<td>P6</td>
+<td>Script QA + Cost agent</td>
+<td>Validator mã + LLM đối chiếu guideline</td>
+<td><code>script-validation</code>: claim, độ dài thoại, cast ID, số cảnh và trần chi phí; lỗi cứng dừng</td>
+</tr>
+<tr>
+<td>V1</td>
+<td>Cast agent</td>
+<td>LTX Elements + catalog trên Ubuntu</td>
+<td><code>cast-reuse</code>: nạp đúng <code>character_id</code>/<code>voice_id</code> và phiên bản, không tự tạo lại vai cũ</td>
+</tr>
+<tr>
+<td>V2</td>
+<td>Storyboard agent</td>
+<td>LTX Studio Storyboard Generator</td>
+<td><code>shot-planning</code>: phân cảnh và bố cục theo kịch bản đã kiểm; người vận hành nhập UI nếu không có API</td>
+</tr>
+<tr>
+<td>V3</td>
+<td>Shot agent</td>
+<td>LTX Flows, image-to-video</td>
+<td><code>shot-generation</code>: still có Element → video nguồn 1080×1920; kiểm từng clip tải ra</td>
+</tr>
+<tr>
+<td>V4</td>
+<td>Product + Editor agent</td>
+<td>PNG gốc, Studio Timeline hoặc FFmpeg</td>
+<td><code>exact-packshot</code>: ghép ảnh gốc, thoại WAV, nhạc và cắt theo timecode</td>
+</tr>
+<tr>
+<td>V5</td>
+<td>QA agent</td>
+<td>ffprobe; faster-whisper; Rekognition CompareFaces/SpeechBrain nếu pilot đạt; checklist người xem</td>
+<td><code>draft-qa</code>: kích thước từng nguồn, transcript, điểm sàng lọc mặt/giọng, logo, claim, chi phí → QA report; người duyệt quyết định lỗi danh tính</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>Người dùng</td>
+<td>Giao diện duyệt/tệp nháp</td>
+<td>Duyệt hoặc yêu cầu sửa theo cảnh; không tự xuất bản</td>
+</tr>
+</tbody>
+</table></div>
+<p>LTX công bố Storyboard nhận ý tưởng hoặc kịch bản và chia thành cảnh/shot, nhưng đó không thay cho brief đã duyệt ở nhánh B. <a href="https://ltx.io/studio/platform/ai-storyboard-generator">Storyboard Generator</a>. <strong>Điểm chưa khép kín:</strong> chưa xác minh API để n8n tự tạo/chỉnh project Studio hoặc lấy mọi clip nguồn; V1–V4 có thể cần người vận hành UI. Nếu mục tiêu là không thao tác UI sau brief, PA1 chỉ được chọn sau pilot chứng minh việc đó.</p>
 <h3 id="chi-phi-va-ieu-kien-loai">Chi phí và điều kiện loại<a class="headerlink" href="#chi-phi-va-ieu-kien-loai" title="Permanent link">&para;</a></h3>
-<p><strong>Tối thiểu tiền nền tảng:</strong> $35 cho tháng có sản xuất, cộng credit vượt gói nếu cần, phí diễn viên/giọng/nhạc, công sửa. <strong>Chưa thể báo tổng một video</strong> từ bảng giá Studio vì credit phụ thuộc model, độ dài, số lượt và thao tác trong UI; phải đo bằng pilot 2 cảnh rồi ngoại suy có ghi sai số. Không dùng giá LTX API để giả làm giá Studio. PA1 bị loại nếu không xuất được từng clip 1080×1920, nhà cung cấp không chấp nhận nhân vật bé, hoặc quy trình thực tế cần chạy hoàn toàn không giám sát.</p>
+<p><strong>Tối thiểu tiền nền tảng:</strong> $35 cho tháng có sản xuất, cộng credit vượt gói nếu cần, phí n8n/LLM tiền kỳ ở nhánh B, phí diễn viên/giọng/nhạc và công sửa. <strong>Chưa thể báo tổng một video</strong> từ bảng giá Studio vì credit phụ thuộc model, độ dài, số lượt và thao tác trong UI; phải đo bằng pilot 2 cảnh rồi ngoại suy có ghi sai số. Không dùng giá LTX API để giả làm giá Studio. PA1 bị loại nếu không xuất được từng clip 1080×1920, nhà cung cấp không chấp nhận vai cần thiết cho video cụ thể, hoặc quy trình thực tế cần chạy hoàn toàn không giám sát.</p>
 <h2 id="6-pa2-n8n-ltx-api-flux2-ffmpeg-tren-ubuntu-hien-co">6. PA2 — n8n + LTX API + FLUX.2 + FFmpeg trên Ubuntu hiện có<a class="headerlink" href="#6-pa2-n8n-ltx-api-flux2-ffmpeg-tren-ubuntu-hien-co" title="Permanent link">&para;</a></h2>
 <h3 id="cong-cu-api-repo">Công cụ, API, repo<a class="headerlink" href="#cong-cu-api-repo" title="Permanent link">&para;</a></h3>
 <div class="table-wrap"><table>
@@ -300,9 +437,9 @@ jobs/&lt;job_id&gt;/
 </thead>
 <tbody>
 <tr>
-<td>n8n self-host + PostgreSQL</td>
-<td>Orchestrator, queue, retry, phê duyệt bản nháp</td>
-<td><a href="https://github.com/n8n-io/n8n">Repo n8n</a>, <a href="https://support.n8n.io/article/can-i-use-your-license-for-my-use-case">giấy phép Community</a></td>
+<td>n8n self-host + PostgreSQL, Wait/Form/Webhook nodes</td>
+<td>Orchestrator, phân nhánh A/B, chờ duyệt brief, queue, retry, phê duyệt bản nháp</td>
+<td><a href="https://github.com/n8n-io/n8n">Repo n8n</a>, <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/">Wait node</a>, <a href="https://support.n8n.io/article/can-i-use-your-license-for-my-use-case">giấy phép Community</a></td>
 </tr>
 <tr>
 <td>Workflow mẫu n8n #3121</td>
@@ -311,8 +448,13 @@ jobs/&lt;job_id&gt;/
 </tr>
 <tr>
 <td>OpenAI Responses API, hoặc LLM khác có JSON Schema</td>
-<td>Script agent chuyển kịch bản tự do thành scene manifest có cấu trúc; kiểm lại bằng mã và người duyệt</td>
-<td><a href="https://platform.openai.com/docs/guides/structured-outputs">Responses/Structured Outputs</a></td>
+<td>Brand agent trích guideline; Brief agent đề xuất; Scriptwriter viết mới ở nhánh B; Script QA tạo scene manifest</td>
+<td><a href="https://developers.openai.com/api/docs/guides/file-inputs">File Inputs</a>, <a href="https://developers.openai.com/api/docs/guides/structured-outputs">Structured Outputs</a></td>
+</tr>
+<tr>
+<td>Parser/OCR theo loại guideline</td>
+<td>Trích chữ, bảng, ảnh trang và nguồn trước khi gọi LLM; OCR phải kiểm lại</td>
+<td><a href="https://github.com/pymupdf/PyMuPDF">PyMuPDF</a>, <a href="https://github.com/tesseract-ocr/tesseract">Tesseract</a> nếu PDF scan; định dạng khác chọn parser phù hợp</td>
 </tr>
 <tr>
 <td>LTX API v2</td>
@@ -344,25 +486,142 @@ jobs/&lt;job_id&gt;/
 <td>TTS cho vai trưởng thành hoặc nhạc đã xác minh quyền; không nạp mẫu giọng trẻ em để huấn luyện</td>
 <td><a href="https://elevenlabs.io/pricing/api">Giá API</a>, <a href="https://elevenlabs.io/use-policy">chính sách người dưới 18</a></td>
 </tr>
+<tr>
+<td>faster-whisper + SpeechBrain; Rekognition CompareFaces tùy chọn</td>
+<td>Đối chiếu transcript tiếng Việt, sàng lọc sai giọng và sai mặt từ keyframe; con người duyệt kết quả cuối</td>
+<td><a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a>, <a href="https://github.com/speechbrain/speechbrain">SpeechBrain</a>, <a href="https://docs.aws.amazon.com/rekognition/latest/dg/faces-comparefaces.html">CompareFaces</a></td>
+</tr>
 </tbody>
 </table></div>
 <p>n8n Community miễn phí khi chỉ người trong tổ chức tạo/sửa workflow. Nếu mở khả năng chỉnh workflow cho khách hàng bên ngoài, giấy phép thay đổi; xem <a href="https://support.n8n.io/article/can-i-use-your-license-for-my-use-case">điều kiện n8n</a>.</p>
 <h3 id="setup-mot-lan-tren-ubuntu">Setup một lần trên Ubuntu<a class="headerlink" href="#setup-mot-lan-tren-ubuntu" title="Permanent link">&para;</a></h3>
 <ol>
 <li>Cài Docker Engine/Compose, n8n và PostgreSQL theo hướng dẫn n8n; gắn volume bền vững cho job/catalog, giới hạn quyền truy cập và lưu API key trong n8n Credentials. Cài FFmpeg/ffprobe trên host hoặc worker container. Tạo key cho LLM parser đã chọn; model và chi phí token là tham số cấu hình, chưa được người dùng chốt.</li>
-<li>Import <a href="https://n8n.io/workflows/3121-ai-powered-short-form-video-generator-with-openai-flux-kling-and-elevenlabs/">workflow #3121</a> làm khung. Thay trigger Sheet bằng nhận manifest/kịch bản từ thư mục hoặc form; thêm các node Validation → Cost cap → Audio-first → Character references → Shot queue → QA → Approval. Bỏ node tự đăng mạng xã hội.</li>
+<li>Import <a href="https://n8n.io/workflows/3121-ai-powered-short-form-video-generator-with-openai-flux-kling-and-elevenlabs/">workflow #3121</a> làm khung. Thay trigger Sheet bằng nhận ảnh/guideline/kịch bản tùy nhánh từ thư mục hoặc form; thêm Brand extraction → Branch A/B → Brief proposal → Wait approval → Scriptwriter → Validation → Cost cap → Audio-first → Character references → Shot queue → QA → Draft approval. Bỏ node tự đăng mạng xã hội.</li>
 <li>Tạo tài khoản/API key ở <a href="https://console.ltx.io/">LTX Console</a> và fal. Tạo thử một still FLUX.2 1080×1920, upload ảnh nguồn sang LTX, gọi POST /v2/image-to-video với model và resolution 1080x1920. Dùng Idempotency-Key; lưu job ID, poll GET theo hướng dẫn, tải video trước khi URL ký hết hạn. <a href="https://docs.ltx.io/async-jobs/">Đời sống job LTX</a>.</li>
 <li>Chốt model, FPS, số lượt tối đa, hạn mức USD/job, danh sách cấm sửa (thoại/logo/claim), cấu trúc JSON và mẫu báo cáo QA. Test một cảnh có nhân vật và một cảnh sản phẩm; đo tỉ lệ sai danh tính.</li>
-<li>Tạo character reference bank: ba cá thể số có version, 3–5 ảnh nhiều góc mỗi người; tạo still đúng vai bằng nhiều tham chiếu/LoRA nếu cần. <strong>LoRA không đồng nghĩa khóa mặt</strong>. Nếu điều kiện danh tính tuyệt đối không đạt trong pilot, PA2 phải chuyển cảnh có người sang render rig 3D của PA3 hoặc bị loại.</li>
+<li>Tạo character reference bank mở rộng: mỗi cá thể số có version, 3–5 ảnh nhiều góc; tạo still đúng vai bằng nhiều tham chiếu/LoRA nếu cần. Video mẫu cần ba diễn viên đầu tiên. <strong>LoRA không đồng nghĩa khóa mặt</strong>. Nếu điều kiện danh tính tuyệt đối không đạt trong pilot, PA2 phải chuyển cảnh có người sang render rig 3D của PA3 hoặc bị loại.</li>
+<li>Tạo schema và phép kiểm độc lập cho <code>brand_spec</code>, <code>brief_proposal</code>, <code>approved_brief</code>, <code>script</code> và <code>scene_manifest</code>; lưu phiên bản prompt/SOP, nguồn dữ kiện, người duyệt, thời điểm duyệt và giới hạn USD/job. Mỗi nhánh không được gọi API video trước cổng kiểm của chính nó.</li>
 </ol>
 <h3 id="luong-n8n-moi-video">Luồng n8n mỗi video<a class="headerlink" href="#luong-n8n-moi-video" title="Permanent link">&para;</a></h3>
-<pre><code class="language-text">Trigger → parse script → validate timing/assets/rights → human resolve blockers
-→ voice WAV + audio-first timeline → classify shots
-→ build/reference stills at 1080x1920 → approve identity plates
-→ LTX v2 async 1080x1920 → download + ffprobe + face/hand/product QA
-→ retry failed shots within cap → FFmpeg edit + exact product PNG overlay
-→ draft MP4 + qa.json + cost.json → human review
+<p>Sơ đồ đánh số để đối chiếu trách nhiệm trong bảng; <code>H1</code> chỉ xuất hiện ở nhánh <strong>chưa có kịch bản</strong>.</p>
+<pre><code class="language-text">[N1 Producer · n8n trigger: ảnh + guideline + kịch bản nếu có]
+                             ↓
+[N2 Brand agent · parser/OCR + LLM → brand_spec/product_facts có nguồn]
+                             ↓
+           ┌─ Có kịch bản ─→ [N3 Script QA · giữ nguyên bản gốc] ─────┐
+           │                                                        │
+           └─ Chỉ ảnh + guideline → [N4 Brief agent · đề xuất]       │
+                                            ↓                       │
+                                     [H1 Người dùng duyệt brief]     │
+                                            ↓                       │
+                                     [N5 Scriptwriter · viết mới] ───┘
+                                                                  ↓
+ [N6 QA/Cost · claim + timing + ngân sách] → [N7 Cast/Voice · ID đã duyệt]
+                                                                  ↓
+ [N8 Shot planner · manifest] → [N9 Image agent · FLUX.2 still 1080×1920]
+                                                                  ↓
+ [N10 Video agent · LTX API 1080×1920] → [N11 QA/retry · ffprobe + identity]
+                                                                  ↓
+ [N12 Editor/Product · FFmpeg + PNG gốc] → [H2 Người dùng duyệt bản nháp]
 </code></pre>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bước</th>
+<th>Agent/người chịu trách nhiệm</th>
+<th>Công cụ hoặc plugin thực thi</th>
+<th>Skill/SOP cần cấu hình; đầu ra/cổng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>N1</td>
+<td>Producer agent</td>
+<td>n8n Form/Webhook/folder trigger, PostgreSQL</td>
+<td><code>intake-routing</code>: job ID, nhánh A/B, asset checksum, quyền dùng</td>
+</tr>
+<tr>
+<td>N2</td>
+<td>Brand/Product agent</td>
+<td>Parser/OCR theo định dạng + Responses API vision/text</td>
+<td><code>brand-extraction</code>: brand_spec, product_facts, claim_allowlist, dẫn chiếu nguồn, điều chưa biết</td>
+</tr>
+<tr>
+<td>N3</td>
+<td>Script QA agent</td>
+<td>Responses Structured Outputs + validator mã</td>
+<td><code>script-preservation</code>: đánh dấu mâu thuẫn guideline, giữ nguyên thoại gốc; lỗi cứng chờ người xử lý</td>
+</tr>
+<tr>
+<td>N4</td>
+<td>Brief agent</td>
+<td>Responses Structured Outputs trong n8n</td>
+<td><code>brief-proposal</code>: đề xuất mục tiêu, khán giả, ý tưởng, CTA, thời lượng; mọi giả định có nhãn</td>
+</tr>
+<tr>
+<td>H1</td>
+<td>Người dùng</td>
+<td>n8n Wait on Form/Webhook có xác thực</td>
+<td>Sửa/duyệt brief, lưu approved_brief; từ chối quay lại N4; chưa duyệt thì không chi video</td>
+</tr>
+<tr>
+<td>N5</td>
+<td>Scriptwriter agent</td>
+<td>Responses Structured Outputs trong n8n</td>
+<td><code>script-drafting</code>: kịch bản mới, phân cảnh, thoại, timecode, nhân vật; bám brief</td>
+</tr>
+<tr>
+<td>N6</td>
+<td>Script QA + Cost agent</td>
+<td>JSON Schema + quy tắc mã + LLM kiểm chéo</td>
+<td><code>script-validation</code>: không claim thiếu nguồn, thoại vừa thời lượng, nguồn ảnh đủ, ước tính chi phí; dừng khi vượt trần</td>
+</tr>
+<tr>
+<td>N7</td>
+<td>Cast/Voice agent</td>
+<td>Catalog <code>character_id</code>/<code>voice_id</code>, WAV/nguồn TTS đã duyệt</td>
+<td><code>cast-reuse</code>: đúng mặt/giọng từng diễn viên; audio-first đo độ dài lời thoại</td>
+</tr>
+<tr>
+<td>N8</td>
+<td>Shot Planner agent</td>
+<td>Responses API + n8n Code node</td>
+<td><code>shot-routing</code>: scene manifest, phân cảnh có người/sản phẩm/cảnh phụ và chiến lược retry</td>
+</tr>
+<tr>
+<td>N9</td>
+<td>Image agent</td>
+<td>fal FLUX.2 Pro API</td>
+<td><code>reference-still</code>: still 1080×1920 từ tham chiếu danh tính, không vẽ lại chữ bao bì</td>
+</tr>
+<tr>
+<td>N10</td>
+<td>Video agent</td>
+<td>LTX v2 async image-to-video API, HTTP Request node</td>
+<td><code>video-generation</code>: clip nguồn 1080×1920, lưu job ID và chi phí</td>
+</tr>
+<tr>
+<td>N11</td>
+<td>QA/Cost agent</td>
+<td>ffprobe + faster-whisper; SpeechBrain/Rekognition CompareFaces nếu đã hiệu chuẩn; n8n retry</td>
+<td><code>shot-qa</code>: loại clip sai kích thước/transcript; điểm mặt/giọng là tín hiệu sàng lọc, cần người duyệt khi không chắc; retry trong trần chi phí</td>
+</tr>
+<tr>
+<td>N12</td>
+<td>Editor/Product agent</td>
+<td>FFmpeg, PNG sản phẩm gốc, nhạc/WAV</td>
+<td><code>exact-packshot</code>: ghép đúng hình sản phẩm và âm thanh; xuất MP4 + qa.json + cost.json</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>Người dùng</td>
+<td>Trang/link duyệt nháp hoặc form n8n</td>
+<td>Duyệt hoặc yêu cầu sửa theo cảnh; không tự xuất bản</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/">Wait node</a> có thể tạm dừng đến khi nộp form hoặc gọi webhook; nhánh B dùng điều kiện này để chặn toàn bộ API video đến lúc brief được duyệt. Không tự động sửa thoại nhánh A. Ở nhánh B, agent được sửa kịch bản <strong>trước khi dựng</strong> trong phạm vi brief đã duyệt để giải quyết lỗi nhịp hoặc claim; nếu không giải quyết được thì dừng và hỏi người phụ trách.</p>
 <p>Mỗi scene có key riêng để retry không tạo lại cảnh đã đạt. Nếu LTX trả content_filtered_error cho cảnh bé, dừng job và ghi lỗi nhà cung cấp; không âm thầm đổi nhân vật hoặc lời thoại. Không dùng text-to-video cho cảnh có nhân vật tái sử dụng nếu chưa có reference still được duyệt. Nếu prompt hoặc chuyển động tạo sai khuôn mặt, đánh lỗi và thử lại trong hạn mức; không gắn nhãn “giữ mặt tuyệt đối”.</p>
 <p>Một lệnh gọi mẫu cho node HTTP Request của n8n (ảnh đầu vào đã được upload sang URI của LTX):</p>
 <pre><code class="language-json">{
@@ -405,9 +664,9 @@ jobs/&lt;job_id&gt;/
 <td style="text-align: right;">$32,64</td>
 </tr>
 <tr>
-<td>FLUX.2 Pro, 16 still × 2,0736 MP × $0,03/MP</td>
-<td style="text-align: right;">khoảng $1,00</td>
-<td style="text-align: right;">khoảng $2,00 nếu cũng tạo lại toàn bộ still</td>
+<td>FLUX.2 Pro still có ảnh tham chiếu</td>
+<td style="text-align: right;">Chưa chốt: phụ thuộc số/MP ảnh đầu vào</td>
+<td style="text-align: right;">Chưa chốt: phụ thuộc số/MP ảnh đầu vào và số still làm lại</td>
 </tr>
 <tr>
 <td>Shotstack render 30 giây, nếu dùng thay FFmpeg</td>
@@ -416,7 +675,7 @@ jobs/&lt;job_id&gt;/
 </tr>
 </tbody>
 </table></div>
-<p><a href="https://docs.ltx.io/pricing/">Giá LTX</a>, <a href="https://docs.ltx.io/models/ltx-2-5/">thời lượng tối thiểu 6 giây</a>, <a href="https://fal.ai/flux-2">giá FLUX.2</a>, <a href="https://shotstack.io/pricing/">giá Shotstack</a>. Chi phí giọng diễn viên, tạo bộ mặt, nhạc, lưu trữ, nhân sự, retry lỗi nhiều hơn hai lượt và phí subscription/API tối thiểu nếu có <strong>chưa bao gồm</strong>. Nếu dùng Eleven Music, giá API là $0,15/phút và quyền thương mại cần gói phù hợp; không cộng mặc định vì chưa chọn nhạc. <a href="https://elevenlabs.io/pricing/api">ElevenAPI</a>.</p>
+<p><a href="https://docs.ltx.io/pricing/">Giá LTX</a>, <a href="https://docs.ltx.io/models/ltx-2-5/">thời lượng tối thiểu 6 giây</a>, <a href="https://fal.ai/models/fal-ai/flux-2-pro/api">giá FLUX.2 Pro endpoint</a>, <a href="https://shotstack.io/pricing/">giá Shotstack</a>. FLUX.2 Pro hiện niêm yết <strong>$0,03 cho megapixel đầu tiên của ảnh đầu ra, cộng $0,015 cho mỗi megapixel đầu vào/đầu ra thêm, làm tròn theo megapixel</strong>; vì số và kích thước ảnh tham chiếu chưa chốt, phép tính cũ <code>$0,03/MP × 16</code> không còn đủ cơ sở. Bảng giữ nguyên kịch bản mẫu <strong>nhánh A</strong>, nên không cộng phí đề xuất brief và viết kịch bản. Ở nhánh B, cộng phí LLM theo token/ảnh trang thực tế, công duyệt brief và số cảnh sau khi kịch bản được viết; không thể dùng mặc định 96 giây video nguồn. Chi phí giọng diễn viên, tạo bộ mặt, nhạc, lưu trữ, nhân sự, retry lỗi nhiều hơn hai lượt và phí subscription/API tối thiểu nếu có <strong>chưa bao gồm</strong>. Nếu dùng Eleven Music, giá API là $0,15/phút và quyền thương mại cần gói phù hợp; không cộng mặc định vì chưa chọn nhạc. <a href="https://elevenlabs.io/pricing/api">ElevenAPI</a>.</p>
 <p><strong>Kết quả phù hợp:</strong> tự động ra bản nháp 1080 theo API và kiểm soát tiền rõ. <strong>Rủi ro cốt lõi:</strong> nguồn ảnh/LoRA và video AI không bảo đảm cùng mesh khuôn mặt. Quy trình QA có thể ngăn bản sai, nhưng cũng có thể khiến job dừng mà không tạo được bản đạt chuẩn.</p>
 <h2 id="7-pa3-n8n-runpod-gpu-thue-blendermpfb-comfyuiltx25">7. PA3 — n8n + Runpod GPU thuê + Blender/MPFB + ComfyUI/LTX‑2.5<a class="headerlink" href="#7-pa3-n8n-runpod-gpu-thue-blendermpfb-comfyuiltx25" title="Permanent link">&para;</a></h2>
 <h3 id="cong-cu-api-repo_1">Công cụ, API, repo<a class="headerlink" href="#cong-cu-api-repo_1" title="Permanent link">&para;</a></h3>
@@ -430,9 +689,14 @@ jobs/&lt;job_id&gt;/
 </thead>
 <tbody>
 <tr>
-<td>n8n trên Ubuntu hiện có</td>
-<td>Điều phối, thông báo và cổng duyệt; dùng cùng LLM JSON Schema parser ở PA2 cho kịch bản tự do</td>
-<td><a href="https://github.com/n8n-io/n8n">n8n</a>, <a href="https://platform.openai.com/docs/guides/structured-outputs">Structured Outputs</a></td>
+<td>n8n trên Ubuntu hiện có + PostgreSQL/Wait node</td>
+<td>Điều phối hai nhánh đầu vào, duyệt brief, QA, thông báo và cổng duyệt bản nháp</td>
+<td><a href="https://github.com/n8n-io/n8n">n8n</a>, <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/">Wait node</a></td>
+</tr>
+<tr>
+<td>LLM có Structured Outputs + parser/OCR</td>
+<td>Trích guideline, đề xuất brief, viết kịch bản nhánh B, lập manifest render; kiểm bằng mã riêng</td>
+<td><a href="https://developers.openai.com/api/docs/guides/file-inputs">OpenAI File Inputs</a>, <a href="https://developers.openai.com/api/docs/guides/structured-outputs">Structured Outputs</a>, <a href="https://github.com/pymupdf/PyMuPDF">PyMuPDF</a></td>
 </tr>
 <tr>
 <td>Runpod Pod + API/CLI</td>
@@ -464,33 +728,169 @@ jobs/&lt;job_id&gt;/
 <td>Ghép 3D, hình phụ, giọng và PNG sản phẩm; kiểm file</td>
 <td><a href="https://ffmpeg.org/">FFmpeg</a></td>
 </tr>
+<tr>
+<td>Montreal Forced Aligner + mô-đun ánh xạ viseme</td>
+<td>Căn lời thoại tiếng Việt vào âm thanh rồi điều khiển rig miệng; hiệu chỉnh diễn xuất bằng nghệ sĩ</td>
+<td><a href="https://mfa-models.readthedocs.io/en/latest/acoustic/Vietnamese/Vietnamese%20MFA%20acoustic%20model%20v3_0_0.html">Model tiếng Việt</a></td>
+</tr>
+<tr>
+<td>faster-whisper + SpeechBrain; Rekognition CompareFaces tùy chọn</td>
+<td>Đối chiếu transcript, sàng lọc sai giọng và sai mặt</td>
+<td><a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a>, <a href="https://github.com/speechbrain/speechbrain">SpeechBrain</a>, <a href="https://docs.aws.amazon.com/rekognition/latest/dg/faces-comparefaces.html">CompareFaces</a></td>
+</tr>
 </tbody>
 </table></div>
 <p>Không dùng workflow Wan 2.2 TI2V‑5B đã khảo sát vì bản này công bố <strong>720p</strong>, trái yêu cầu mọi cảnh nguồn 1080×1920. <a href="https://github.com/Wan-Video/Wan2.2">Wan 2.2</a>.</p>
 <h3 id="setup-mot-lan_1">Setup một lần<a class="headerlink" href="#setup-mot-lan_1" title="Permanent link">&para;</a></h3>
 <ol>
-<li><strong>Tài sản diễn viên:</strong> nghệ sĩ tạo ba cá thể số gốc từ MPFB/Blender hoặc sculpt mới, hoàn thiện mesh, skin shader, tóc, rig mặt, viseme, áo dài và bộ biểu cảm. Duyệt render nhiều góc ở 1080×1920. Lưu file .blend, texture, rig version và character_id. MPFB là điểm khởi đầu, <strong>không tự tạo chất lượng điện ảnh</strong>.</li>
+<li><strong>Tài sản diễn viên:</strong> nghệ sĩ tạo từng cá thể số gốc từ MPFB/Blender hoặc sculpt mới, hoàn thiện mesh, skin shader, tóc, rig mặt, viseme, trang phục và bộ biểu cảm. Duyệt render nhiều góc ở 1080×1920. Lưu file .blend, texture, rig version, <code>character_id</code> và <code>voice_id</code>. Video mẫu cần ba cá thể và trang phục áo dài. MPFB là điểm khởi đầu, <strong>không tự tạo chất lượng điện ảnh</strong>.</li>
 <li><strong>Bối cảnh dùng lại:</strong> xây phòng khách Huế, bàn thờ, khay trà, mai, dụng cụ thắp hương. Tách đạo cụ và ánh sáng theo scene template để dùng lại nhưng không khóa kịch bản vào bối cảnh Tết.</li>
-<li><strong>Giọng:</strong> tuyển một hoặc nhiều diễn viên trưởng thành có quyền dùng dài hạn theo vai. Giữ WAV sạch và hợp đồng quyền; với bé dùng diễn viên trưởng thành được phép. Tạo hoặc nhập phoneme/viseme track; kiểm tay mặt/lip sync thủ công ở bản đầu. Không dùng giọng thật của người dưới 18 tuổi để train ElevenLabs. <a href="https://elevenlabs.io/use-policy">Chính sách</a>.</li>
+<li><strong>Giọng:</strong> tuyển một hoặc nhiều diễn viên trưởng thành có quyền dùng dài hạn theo vai. Giữ WAV sạch và hợp đồng quyền; với vai bé của mẫu có thể dùng diễn viên trưởng thành. Dùng Montreal Forced Aligner với model tiếng Việt để căn transcript vào WAV, rồi ánh xạ âm vị sang viseme của rig; nghệ sĩ phải chỉnh lip sync và diễn xuất ở bản đầu. Nếu dùng ElevenLabs Professional Voice Clone, chính <strong>chủ giọng</strong> phải tạo/xác minh trên tài khoản của họ rồi chia sẻ quyền dùng, không lấy WAV của diễn viên để tự tạo PVC trên tài khoản dự án. <a href="https://mfa-models.readthedocs.io/en/latest/acoustic/Vietnamese/Vietnamese%20MFA%20acoustic%20model%20v3_0_0.html">Model tiếng Việt</a>, <a href="https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/can-i-create-a-professional-voice-clone-of-someone-elses-voice">quy tắc PVC</a>, <a href="https://elevenlabs.io/use-policy">chính sách người dưới 18</a>.</li>
 <li><strong>Hạ tầng GPU thuê:</strong> tạo tài khoản, API key, SSH key và volume Runpod; container cố định phiên bản Blender, ComfyUI, Python/CUDA và model. Dùng một GPU <strong>L40S 48GB</strong> để thử workflow hỗn hợp hoặc <strong>A100 80GB</strong> khi cần biên VRAM lớn; giá niêm yết lần lượt <strong>$1,09/giờ</strong> và <strong>$2,09/giờ</strong> trên Secure Cloud, tùy khu vực/còn hàng. <a href="https://www.runpod.io/gpu-models/l40s">L40S</a>, <a href="https://www.runpod.io/gpu-models/a100-pcie">A100 PCIe</a>. LTX‑2.5 yêu cầu tối thiểu 32GB VRAM, khuyến nghị A100/H100 và 64GB RAM host. <a href="https://docs.ltx.io/open-source-model/getting-started/system-requirements/">Yêu cầu LTX</a>.</li>
 <li><strong>Render benchmark:</strong> một cảnh cận mặt có thoại, một cảnh ba người, một cảnh macro khói và một packshot; ghi GPU giờ, peak VRAM, thời gian tải model, dung lượng tệp, chất lượng. Không ngoại suy giá cả video từ benchmark Wan 720p.</li>
-<li><strong>Orchestration:</strong> n8n tạo/resume Pod, đẩy manifest và tài sản đã duyệt lên volume, gọi ComfyUI /prompt hoặc Blender background CLI, tải kết quả về Ubuntu, chạy ffprobe, sau đó dừng Pod. Trên Runpod, Pod dừng vẫn có thể tính phí volume; không để Pod chạy chờ duyệt. <a href="https://docs.runpod.io/pods/manage-pods">Quản lý Pod</a>.</li>
+<li><strong>Orchestration:</strong> n8n nhận ảnh/guideline/kịch bản tùy nhánh, chạy parser/LLM, tạm dừng chờ duyệt brief ở nhánh B, rồi kiểm kịch bản và tài sản. Chỉ sau cổng nội dung, n8n mới tạo/resume Pod, đẩy manifest và tài sản đã duyệt lên volume, gọi ComfyUI /prompt hoặc Blender background CLI, tải kết quả về Ubuntu, chạy ffprobe, sau đó dừng Pod. Trên Runpod, Pod dừng vẫn có thể tính phí volume; không để Pod chạy chờ duyệt. <a href="https://docs.runpod.io/pods/manage-pods">Quản lý Pod</a>.</li>
+<li><strong>Schema/SOP:</strong> phiên bản hóa <code>brand_spec</code>, <code>brief_proposal</code>, <code>approved_brief</code>, <code>script</code>, <code>render_manifest</code>, prompt và checklist QA; tạo validator để claim/thời lượng/quyền tài sản sai thì dừng trước khi thuê GPU.</li>
 </ol>
 <p>Lệnh render minh họa trên Pod, với kích thước và FPS đã lưu trong file .blend:</p>
 <pre><code class="language-bash">blender -b scene.blend -E CYCLES -o /workspace/render/frame_##### -F PNG -a
 </code></pre>
 <p>Blender hỗ trợ render headless bằng -b/-a; ComfyUI nhận workflow tại POST /prompt và trả kết quả qua /history/{prompt_id}. Pod được dừng bằng API hoặc CLI sau khi tải đủ file. <a href="https://docs.blender.org/manual/en/latest/advanced/command_line/render.html">Blender CLI</a>, <a href="https://docs.comfy.org/development/comfyui-server/comms_routes">ComfyUI API</a>, <a href="https://docs.runpod.io/pods/manage-pods">Runpod Pod API</a>.</p>
 <h3 id="chay-moi-video_1">Chạy mỗi video<a class="headerlink" href="#chay-moi-video_1" title="Permanent link">&para;</a></h3>
-<ol>
-<li>Script agent phân cảnh tự do và gắn nhân vật/đạo cụ đã có. Cảnh yêu cầu hành động mới không có animation asset sẽ tạo nhiệm vụ animation mới; bản nháp có thể dùng blocking thô nhưng phải đánh dấu.</li>
-<li>Audio agent thu/nhập thoại đúng diễn viên, dựng animatic và khóa timecode sau khi xử lý mâu thuẫn thời lượng.</li>
-<li>Motion agent lấy <strong>cùng file rig</strong> cho mọi cảnh thấy mặt; tạo camera, pose, biểu cảm và lip sync, render Blender ở 1080×1920. Mô hình tạo sinh không thay khuôn mặt ở những cảnh này.</li>
-<li>Atmosphere agent dùng ComfyUI/LTX‑2.5 cho cảnh không cần danh tính cố định như khói, nền, ánh sáng, động tác đạo cụ; mọi output nhận vào phải là 1080×1920. Nếu workflow nội bộ của model có nhiều tầng latent, tiêu chí nhận là <strong>clip nguồn cuối cùng trước timeline</strong> đúng 1080×1920, không có clip 720p đưa vào editor.</li>
-<li>Product agent ghép ảnh hộp gốc vào full-HD canvas; cảnh yêu cầu hộp lớn hơn mức ảnh 1254×1254 chịu được phải báo cần ảnh mới. Không AI vẽ lại chữ.</li>
-<li>Editor ghép, color grade, âm thanh và end card. QA tự động kiểm metadata, transcript, checksum asset, camera/shot checklist; người duyệt đánh dấu lỗi diễn xuất, tính điện ảnh, nét mặt và văn hóa.</li>
-</ol>
+<p>Sơ đồ đặt cổng duyệt <strong>trước</strong> bước thuê GPU. Cảnh có mặt diễn viên tái sử dụng đi theo mesh/rig cố định; cảnh phụ chỉ dùng model tạo sinh khi không làm thay danh tính.</p>
+<pre><code class="language-text">[G1 Producer · n8n nhận ảnh/guideline/kịch bản nếu có]
+                           ↓
+[G2 Brand agent · parser/OCR + LLM → brand_spec/product_facts có nguồn]
+                           ↓
+          ┌─ Có kịch bản ─→ [G3 Script QA · giữ bản gốc] ────────┐
+          │                                                    │
+          └─ Chỉ ảnh + guideline → [G4 Brief agent · đề xuất]   │
+                                           ↓                   │
+                                    [H1 Người dùng duyệt brief] │
+                                           ↓                   │
+                                    [G5 Scriptwriter · viết mới]┘
+                                                              ↓
+                [G6 QA/Cost · claim + timing + tài sản + ngân sách]
+                                                              ↓
+            [G7 Cast/Audio · character_id/voice_id + animatic]
+                                                              ↓
+               [G8 Render planner · manifest + GPU estimate]
+                                                              ↓
+             [G9 Runpod agent · cấp GPU sau cổng kiểm]
+                                                              ↓
+             ┌─ Có mặt diễn viên → [G10 Motion · Blender/rig] ─┐
+             └─ Cảnh phụ → [G11 Atmosphere · ComfyUI/LTX] ──────┘
+                                                              ↓
+             [G12 Product/Editor · PNG gốc + FFmpeg]
+                                                              ↓
+             [G13 QA/Cost · ffprobe + face/voice + dừng Pod]
+                                                              ↓
+                              [H2 Người dùng duyệt bản nháp]
+</code></pre>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bước</th>
+<th>Agent/người chịu trách nhiệm</th>
+<th>Công cụ hoặc plugin thực thi</th>
+<th>Skill/SOP cần cấu hình; đầu ra/cổng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G1</td>
+<td>Producer agent</td>
+<td>n8n Form/Webhook/folder trigger + PostgreSQL</td>
+<td><code>intake-routing</code>: job ID, nhánh A/B, nguồn ảnh, quyền tài sản</td>
+</tr>
+<tr>
+<td>G2</td>
+<td>Brand/Product agent</td>
+<td>Parser/OCR theo định dạng + Responses API</td>
+<td><code>brand-extraction</code>: brand_spec, product_facts, claim_allowlist, dẫn chiếu và điều chưa biết</td>
+</tr>
+<tr>
+<td>G3</td>
+<td>Script QA agent</td>
+<td>Structured Outputs + validator mã</td>
+<td><code>script-preservation</code>: kiểm kịch bản gốc với guideline, giữ nguyên thoại; lỗi cứng hỏi người dùng</td>
+</tr>
+<tr>
+<td>G4</td>
+<td>Brief agent</td>
+<td>Responses Structured Outputs</td>
+<td><code>brief-proposal</code>: nêu rõ dữ kiện, đề xuất và phần chưa xác định</td>
+</tr>
+<tr>
+<td>H1</td>
+<td>Người dùng</td>
+<td>n8n Wait on Form/Webhook có xác thực</td>
+<td>Sửa/duyệt approved_brief; từ chối quay lại G4; chưa duyệt thì không viết kịch bản hoặc thuê GPU</td>
+</tr>
+<tr>
+<td>G5</td>
+<td>Scriptwriter agent</td>
+<td>Responses Structured Outputs</td>
+<td><code>script-drafting</code>: kịch bản mới có cảnh/thoại/timecode/cast, bám brief</td>
+</tr>
+<tr>
+<td>G6</td>
+<td>Script QA + Cost agent</td>
+<td>Validator mã, LLM kiểm chéo, catalog</td>
+<td><code>script-validation</code>: claim có nguồn, thoại vừa slot, quyền tài sản, trần chi phí; dừng nếu lỗi</td>
+</tr>
+<tr>
+<td>G7</td>
+<td>Cast/Audio agent</td>
+<td>Character/voice catalog, WAV + Montreal Forced Aligner tiếng Việt + viseme mapping</td>
+<td><code>cast-reuse</code>: lấy đúng mesh/rig/giọng mỗi diễn viên; căn thoại và dựng animatic, kiểm tay cảnh cận</td>
+</tr>
+<tr>
+<td>G8</td>
+<td>Render Planner agent</td>
+<td>n8n Code node + Blender scene templates</td>
+<td><code>render-planning</code>: gán rig, bối cảnh, animation asset, cảnh phụ, GPU giờ ước tính; tài sản mới tạo task cho nghệ sĩ</td>
+</tr>
+<tr>
+<td>G9</td>
+<td>Infrastructure agent</td>
+<td>Runpod API/CLI + volume</td>
+<td><code>gpu-lifecycle</code>: chỉ bật Pod sau G6–G8; ghi thời gian/chi phí và job ID</td>
+</tr>
+<tr>
+<td>G10</td>
+<td>Motion agent</td>
+<td>Blender headless, MPFB/rig đã duyệt</td>
+<td><code>character-render</code>: cùng mesh/rig cho cảnh thấy mặt, render 1080×1920, lip sync</td>
+</tr>
+<tr>
+<td>G11</td>
+<td>Atmosphere agent</td>
+<td>ComfyUI API + LTX‑2.5 open weights</td>
+<td><code>atmosphere-render</code>: khói/nền/đạo cụ không đổi danh tính; chỉ nhận clip nguồn 1080×1920</td>
+</tr>
+<tr>
+<td>G12</td>
+<td>Product + Editor agent</td>
+<td>PNG sản phẩm gốc + FFmpeg</td>
+<td><code>exact-packshot</code>: ghép sản phẩm, nhạc, thoại, color grade và MP4 nháp</td>
+</tr>
+<tr>
+<td>G13</td>
+<td>QA/Cost agent</td>
+<td>ffprobe, checksum, faster-whisper; SpeechBrain/Rekognition nếu đã hiệu chuẩn; Runpod API</td>
+<td><code>draft-qa</code>: báo lỗi/cost, retry trong hạn mức; so khớp mesh/rig theo ID, tải kết quả rồi dừng Pod</td>
+</tr>
+<tr>
+<td>H2</td>
+<td>Người dùng</td>
+<td>Form/link duyệt nháp</td>
+<td>Duyệt hoặc yêu cầu sửa theo cảnh; không tự xuất bản</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ở nhánh A, G3 không viết lại brief hoặc thoại. Ở nhánh B, G5 có thể sửa bản tự viết trước render để đạt nhịp đã duyệt. Nếu kịch bản yêu cầu hành động, bối cảnh hoặc diễn viên chưa có tài sản tương ứng, G8 tạo nhiệm vụ sản xuất tài sản; <strong>không giả định</strong> Blender có sẵn chuyển động điện ảnh cho mọi kịch bản.</p>
 <h3 id="chi-phi-va-gioi-han">Chi phí và giới hạn<a class="headerlink" href="#chi-phi-va-gioi-han" title="Permanent link">&para;</a></h3>
-<p><strong>Chi phí vận hành/video:</strong> GPU giờ thực tế × $1,09 (L40S) hoặc × $2,09 (A100 PCIe), cộng volume/storage, truyền dữ liệu nếu có, nhạc/giọng và nhân sự. Chưa có benchmark trên kịch bản này nên <strong>không có cơ sở báo số giờ GPU</strong>. Phí GPU được đo riêng theo giai đoạn dựng diễn viên, render 3D, tạo cảnh phụ và sửa cảnh.</p>
+<p><strong>Chi phí vận hành/video:</strong> GPU giờ thực tế × $1,09 (L40S) hoặc × $2,09 (A100 PCIe), cộng volume/storage, truyền dữ liệu nếu có, nhạc/giọng và nhân sự. Nhánh B cộng thêm LLM trích guideline/brief/kịch bản và công duyệt brief; nhánh A chỉ có chi phí kiểm kịch bản. Chưa có benchmark trên kịch bản này nên <strong>không có cơ sở báo số giờ GPU</strong>. Phí GPU được đo riêng theo giai đoạn dựng diễn viên, render 3D, tạo cảnh phụ và sửa cảnh.</p>
 <p><strong>Chi phí đầu tư một lần:</strong> tạo ba nhân vật giống thật, rig mặt/tóc/áo dài, nhà/bàn thờ và bộ animation; phải lấy báo giá hoặc đo giờ nội bộ. <a href="https://www.upwork.com/hire/blender3d-freelancers/">Upwork</a> nêu ví dụ thị trường dự án rig/animation từ $2.500+ và pipeline đầy đủ từ $5.000+; đó <strong>không phải báo giá</strong> cho ba người cùng 19 cảnh. Tài sản 3D làm lần đầu sẽ được tái dùng nhiều video, phân bổ theo sản lượng thực tế.</p>
 <p><strong>Giới hạn kịch bản bất kỳ:</strong> hệ thống có thể nhận và lập kế hoạch cho mọi cấu trúc kịch bản, nhưng cảnh có hành động, bối cảnh hoặc nhân vật chưa có trong thư viện cần tạo tài sản mới. Không thể cam kết tự động đạt chất phim điện ảnh với mọi hành động mới. Bản nháp phải nêu rõ cảnh nào dùng animation thô và điểm nào cần nghệ sĩ sửa.</p>
 <p><strong>Giấy phép:</strong> mã và trọng số LTX‑2.5 có điều kiện thương mại riêng; tổ chức doanh thu hằng năm từ $10 triệu phải xin giấy phép trả phí cho việc dùng trọng số theo <a href="https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x">license LTX‑2.x</a>. Cần kiểm điều khoản trước khi self-host cho quảng cáo.</p>
@@ -540,7 +940,144 @@ jobs/&lt;job_id&gt;/
 </table></div>
 <p>Nếu ưu tiên <strong>kiểm tra ý tưởng nhanh</strong>, PA1 là ứng viên có nhiều công cụ dựng sẵn nhưng phải vượt cổng 1080 và tự động hóa. Nếu cần <strong>bản nháp tự động với giá API đo được</strong>, PA2 là ứng viên phù hợp nhất về vận hành, với rủi ro danh tính. Nếu <strong>cùng khuôn mặt là điều kiện cứng không chấp nhận sai</strong>, PA3 có cấu trúc tài sản phù hợp nhất; chi phí mở đầu và công dựng cao hơn. Đây là tiêu chí lựa chọn, <strong>chưa phải quyết định thay người dùng</strong>.</p>
 <h3 id="thong-tin-can-co-e-chot-bao-gia-tongvideo">Thông tin cần có để chốt báo giá tổng/video<a class="headerlink" href="#thong-tin-can-co-e-chot-bao-gia-tongvideo" title="Permanent link">&para;</a></h3>
-<p>Sản lượng dự kiến mỗi tháng; chọn tính cả nhân sự hay chỉ phí dịch vụ; báo giá/nguồn lực tạo ba diễn viên số và bối cảnh; phí và phạm vi quyền của diễn viên lồng tiếng; bản ảnh sản phẩm lớn hơn nếu packshot gần; tiêu chuẩn lỗi chấp nhận ở bản nháp; chính sách giữ dữ liệu trên nhà cung cấp. Không có những số này, mọi “tổng chi phí sản xuất một video” sẽ là giả định thiếu căn cứ.</p></main>
+<p>Sản lượng dự kiến mỗi tháng; chọn tính cả nhân sự hay chỉ phí dịch vụ; báo giá/nguồn lực tạo diễn viên số và bối cảnh; phí và phạm vi quyền của diễn viên lồng tiếng; định dạng/độ dài guideline để đo token/giờ kiểm; bản ảnh sản phẩm lớn hơn nếu packshot gần; tiêu chuẩn lỗi chấp nhận ở bản nháp; chính sách giữ dữ liệu trên nhà cung cấp. Với nhánh B còn cần brief đã duyệt và kịch bản mới để xác định số cảnh. Không có những số này, mọi “tổng chi phí sản xuất một video” sẽ là giả định thiếu căn cứ.</p>
+<h2 id="9-ra-soat-lua-chon-cong-cu-cho-tung-cong-oan">9. Rà soát lựa chọn công cụ cho từng công đoạn<a class="headerlink" href="#9-ra-soat-lua-chon-cong-cu-cho-tung-cong-oan" title="Permanent link">&para;</a></h2>
+<p><strong>Trạng thái đánh giá:</strong> các bảng dưới đây là lựa chọn kỹ thuật có căn cứ từ tài liệu nhà cung cấp/repo, <strong>chưa phải kết quả so sánh chất lượng trên video của dự án</strong>. “Ưu tiên thử” nghĩa là có lý do để chạy pilot trước; “chưa chốt” nghĩa là một điều kiện cứng còn thiếu bằng chứng. Không gọi công cụ nào là “phù hợp nhất” tuyệt đối khi chưa kiểm file cảnh nguồn, danh tính xuyên video, tiếng Việt và chi phí thực tế.</p>
+<h3 id="pa1-saas-so-sanh-ltx-studio-voi-invideo-va-creatify">PA1 — SaaS: so sánh LTX Studio với InVideo và Creatify<a class="headerlink" href="#pa1-saas-so-sanh-ltx-studio-voi-invideo-va-creatify" title="Permanent link">&para;</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Công đoạn</th>
+<th>Ưu tiên thử / công cụ đang thiết kế</th>
+<th>Lý do và giới hạn quyết định</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nhận ảnh, guideline, brand memory</td>
+<td><strong>InVideo Agent Two</strong> ưu tiên pilot; LTX Studio + n8n/LLM là bản thiết kế hiện tại</td>
+<td>InVideo công bố nhận brand book, sản phẩm và kịch bản trong project memory; LTX Elements mạnh về tài sản hình nhưng trích guideline/brief duyệt cần lớp ngoài. <a href="https://invideo.io/make/ai-ad-films/">InVideo ad films</a>, <a href="https://help.ltx.io/hc/en-us/articles/33578393195922-Introduction-to-Elements">LTX Elements</a></td>
+</tr>
+<tr>
+<td>Đề xuất brief, duyệt, viết kịch bản</td>
+<td><strong>n8n Wait + Responses</strong> nếu cần cổng duyệt có log và dữ liệu cấu trúc; InVideo co-writer là ứng viên UI</td>
+<td>InVideo công bố hỗ trợ viết script từ proposition, nhưng chưa xác minh cơ chế xuất <code>approved_brief</code>/API để chạy không giám sát sau duyệt. <a href="https://invideo.io/make/ai-ad-films/">InVideo ad films</a>, <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/">n8n Wait</a></td>
+</tr>
+<tr>
+<td>Tạo/lưu diễn viên và giọng</td>
+<td><strong>InVideo casting/context</strong> ưu tiên pilot; <strong>LTX Elements</strong> đối chứng</td>
+<td>InVideo công bố character sheet được duyệt và giọng gắn với nhân vật; LTX Elements có thể dùng lại ảnh nhưng phạm vi project, Brand Kit Enterprise mới dùng chung ở mức tổ chức. Cả hai cần thử nhiều video và kiểm điều khoản vai cụ thể. <a href="https://invideo.io/make/ai-filmmaking/">InVideo filmmaking</a>, <a href="https://help.ltx.io/hc/en-us/articles/33578393195922-Introduction-to-Elements">LTX Elements</a></td>
+</tr>
+<tr>
+<td>Storyboard, cảnh phim, dựng nháp</td>
+<td><strong>Chưa chốt SaaS</strong> giữa InVideo và LTX</td>
+<td>Cả hai công bố làm phim nhiều cảnh; chưa có bằng chứng công khai đủ để khẳng định <strong>mọi clip nguồn</strong> xuất 1080×1920. InVideo gói có model 1080p không đồng nghĩa mọi cảnh nguồn đúng 1080. <a href="https://invideo.io/pricing/">InVideo pricing</a>, <a href="https://ltx.io/studio/platform/ai-storyboard-generator">LTX Storyboard</a></td>
+</tr>
+<tr>
+<td>Packshot đúng nguyên bản, QA</td>
+<td><strong>PNG gốc + FFmpeg/ffprobe ngoài SaaS</strong></td>
+<td>Cam kết “sản phẩm nhất quán” của vendor chưa thay thế được kiểm logo/chữ/bố cục chính xác. Cần tải file nguồn để kiểm; nếu SaaS không cho tải, không đạt tiêu chí dự án. <a href="https://ffmpeg.org/ffprobe.html">ffprobe</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Kết luận PA1:</strong> nên thử InVideo trước vì phạm vi công bố gần quy trình khép kín hơn LTX; giữ LTX làm đối chứng cho chất phim và điều khiển cảnh. <a href="https://help.creatify.ai/en/articles/17323796-ad-agent">Creatify Ad Agent</a> nhận ảnh, viết concept/script và tạo quảng cáo, nhưng chưa thấy bằng chứng tốt hơn hai công cụ trên cho câu chuyện điện ảnh nhiều diễn viên với cảnh nguồn 1080×1920. Chưa thay kiến trúc PA1 trong tài liệu trước khi pilot. Chính sách vai của từng nhà cung cấp phải kiểm theo video cụ thể; không lấy một vai của mẫu làm quy tắc cho toàn thư viện.</p>
+<h3 id="pa2-api-tren-may-ubuntu-hien-co">PA2 — API trên máy Ubuntu hiện có<a class="headerlink" href="#pa2-api-tren-may-ubuntu-hien-co" title="Permanent link">&para;</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Công đoạn</th>
+<th>Công cụ ưu tiên</th>
+<th>Đối chứng/giới hạn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Điều phối, cổng duyệt, retry</td>
+<td><strong>n8n + PostgreSQL + Wait node</strong></td>
+<td>Có form/webhook tạm dừng workflow để duyệt brief; template cộng đồng chỉ là khung, không đáp ứng sẵn các tiêu chí của dự án. <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/">n8n Wait</a>, <a href="https://n8n.io/workflows/3121-ai-powered-short-form-video-generator-with-openai-flux-kling-and-elevenlabs/">template #3121</a></td>
+</tr>
+<tr>
+<td>Trích guideline và ảnh sản phẩm</td>
+<td><strong>PyMuPDF/Tesseract theo định dạng + Responses File Inputs/vision</strong></td>
+<td>PDF được API đưa cả chữ và ảnh trang vào model; file không phải PDF có thể mất ảnh nhúng, nên parser/convert cần chọn khi biết định dạng guideline. OCR tiếng Việt dùng dữ liệu <code>vie</code>; kết quả vẫn phải đối chiếu ảnh gốc. <a href="https://developers.openai.com/api/docs/guides/file-inputs">File Inputs</a>, <a href="https://github.com/tesseract-ocr/tessdoc/blob/main/Data-Files.md">Tesseract data</a></td>
+</tr>
+<tr>
+<td>Brief và kịch bản có cấu trúc</td>
+<td><strong>Responses Structured Outputs + validator mã</strong></td>
+<td>Chọn làm baseline vì có JSON Schema cho <code>brief_proposal</code>/<code>script</code> và đầu vào file/ảnh trong cùng hệ API. Chưa chọn model hay khẳng định chất viết tiếng Việt tốt nhất trước khi có guideline và bài chấm mẫu. <a href="https://developers.openai.com/api/docs/guides/structured-outputs">Structured Outputs</a></td>
+</tr>
+<tr>
+<td>Ảnh tham chiếu diễn viên/cảnh</td>
+<td><strong>FLUX.2 Pro multi-reference</strong> để thử</td>
+<td>API hỗ trợ nhiều ảnh tham chiếu và kích thước tùy chọn, thuận cho tạo still. Chưa chứng minh cùng khuôn mặt qua nhiều góc/video; ảnh/LoRA không là khóa danh tính cứng. <a href="https://fal.ai/models/fal-ai/flux-2-pro/edit">FLUX.2 Pro</a></td>
+</tr>
+<tr>
+<td>Clip nguồn dọc 1080×1920</td>
+<td><strong>LTX‑2.5 API image-to-video</strong></td>
+<td>Tài liệu giá ghi trực tiếp độ phân giải <code>1080x1920</code>; phải thử tải clip để xác nhận. Không dùng Runway image-to-video <code>auto_1080p</code> làm thay thế cho yêu cầu nguồn vì tài liệu API nói nó render 720p rồi upscale. <a href="https://docs.ltx.io/pricing/">LTX pricing</a>, <a href="https://docs.dev.runwayml.com/api-details/api_changelog/">Runway changelog</a></td>
+</tr>
+<tr>
+<td>Giọng tái sử dụng</td>
+<td><strong>WAV diễn viên đã ký quyền</strong> cho mẫu; TTS/PVC là tùy chọn sau xác minh</td>
+<td>Giữ <code>voice_id</code> và bản thu mẫu. ElevenLabs PVC của diễn viên khác phải do chính chủ giọng tạo/xác minh và chia sẻ quyền, dự án không tự clone trên tài khoản mình. <a href="https://elevenlabs.io/docs/help-center/product/voices/voice-cloning/can-i-create-a-professional-voice-clone-of-someone-elses-voice">ElevenLabs PVC</a></td>
+</tr>
+<tr>
+<td>Dựng, sản phẩm, QA</td>
+<td><strong>FFmpeg/ffprobe</strong> + faster-whisper; SpeechBrain/Rekognition chỉ là bộ lọc ứng viên</td>
+<td>FFmpeg ghép PNG thật và kiểm kích thước; ASR kiểm thoại; điểm mặt/giọng có sai số nên cần hiệu chuẩn và người duyệt. <a href="https://ffmpeg.org/ffprobe.html">ffprobe</a>, <a href="https://github.com/SYSTRAN/faster-whisper">faster-whisper</a>, <a href="https://docs.aws.amazon.com/rekognition/latest/dg/faces-comparefaces.html">CompareFaces</a>, <a href="https://github.com/speechbrain/speechbrain">SpeechBrain</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Kết luận PA2:</strong> đây là stack API rõ nhất để tự động đến bản nháp với độ phân giải nguồn kiểm được, nhưng <strong>chưa đạt chứng cứ giữ mặt cứng</strong> cho mọi diễn viên. Nếu pilot danh tính không đạt ngưỡng người dùng đặt, phải thay tuyến cảnh có người bằng tài sản rig của PA3 hoặc bỏ PA2; QA không thể biến ảnh tham chiếu thành bảo đảm tuyệt đối.</p>
+<h3 id="pa3-gpu-thue-va-dien-vien-3d-co-inh">PA3 — GPU thuê và diễn viên 3D cố định<a class="headerlink" href="#pa3-gpu-thue-va-dien-vien-3d-co-inh" title="Permanent link">&para;</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Công đoạn</th>
+<th>Công cụ ưu tiên</th>
+<th>Đối chứng/giới hạn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brief, kịch bản, duyệt</td>
+<td><strong>Cùng n8n + Responses + validator của PA2</strong></td>
+<td>Không thuê GPU khi còn chờ duyệt brief hoặc còn lỗi claim/thời lượng; công đoạn này chạy trên máy điều phối.</td>
+</tr>
+<tr>
+<td>Tạo và khóa danh tính diễn viên</td>
+<td><strong>Blender + mesh/rig gốc do nghệ sĩ hoàn thiện</strong>; MPFB chỉ làm điểm khởi đầu</td>
+<td>Cùng file mesh/rig/texture cho mọi video là cách khóa tài sản mặt có thể kiểm phiên bản. Character Creator 5 chỉ hỗ trợ Windows, không khớp máy Linux đã cho. MetaHuman/Unreal trên Linux cần thẩm định plugin, phần cứng và quyền trước khi cân nhắc thay. <a href="https://docs.blender.org/manual/en/latest/advanced/command_line/render.html">Blender CLI</a>, <a href="https://faq.reallusion.com/en/Product/Character-Creator/Character_Creator_5">Character Creator 5</a>, <a href="https://dev.epicgames.com/documentation/metahuman/plugins-overview">MetaHuman plugins</a></td>
+</tr>
+<tr>
+<td>Thoại, lip sync tiếng Việt</td>
+<td><strong>WAV cố định + Montreal Forced Aligner tiếng Việt + ánh xạ viseme của rig</strong></td>
+<td>MFA có model tiếng Việt cho forced alignment, nhưng không tự tạo diễn xuất mặt điện ảnh; cần nghệ sĩ hiệu chỉnh cảnh cận. <a href="https://mfa-models.readthedocs.io/en/latest/acoustic/Vietnamese/Vietnamese%20MFA%20acoustic%20model%20v3_0_0.html">MFA tiếng Việt</a></td>
+</tr>
+<tr>
+<td>Cảnh có mặt, cảnh phụ</td>
+<td><strong>Blender headless</strong> cho diễn viên; <strong>ComfyUI + LTX‑2.5</strong> cho cảnh phụ</td>
+<td>Blender render được qua CLI trên Linux; ComfyUI là tích hợp LTX được nhà cung cấp khuyến nghị, nhưng LTX‑2.5 cần NVIDIA VRAM tối thiểu 32GB và RAM host tối thiểu 32GB, khuyến nghị 64GB. <a href="https://docs.blender.org/manual/en/latest/advanced/command_line/render.html">Blender CLI</a>, <a href="https://docs.ltx.io/open-source-model/integration-tools/comfy-ui/">LTX ComfyUI</a>, <a href="https://docs.ltx.io/open-source-model/getting-started/system-requirements/">yêu cầu LTX</a></td>
+</tr>
+<tr>
+<td>Cấp/dừng GPU và dữ liệu</td>
+<td><strong>Runpod Pod API/CLI + volume</strong></td>
+<td>Phù hợp vì có thao tác tạo, dừng Pod bằng CLI; cần đo thời gian tải model/render và phí storage. Chưa đủ benchmark để nói Runpod rẻ nhất so với nơi thuê GPU khác. <a href="https://docs.runpod.io/pods/manage-pods">Runpod Pods</a>, <a href="https://docs.runpod.io/accounts-billing/billing">billing</a></td>
+</tr>
+<tr>
+<td>Ghép và QA</td>
+<td><strong>FFmpeg/ffprobe + checksum mesh/rig/voice + faster-whisper</strong></td>
+<td>Kiểm file tài sản đúng ID quyết định hơn điểm nhận diện mặt trong PA3; kiểm bằng mắt/tai vẫn cần cho diễn xuất, lip sync và chất phim.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Kết luận PA3:</strong> Blender + rig cố định là lựa chọn vận hành phù hợp nhất đã tìm được cho <strong>máy điều phối Linux + GPU thuê</strong> và yêu cầu danh tính tài sản, nhưng không tự tạo con người giống thật. Chất phim và tốc độ phụ thuộc nghệ sĩ, animation asset và benchmark GPU; Runpod là lựa chọn khả thi, chưa được chứng minh là nơi thuê rẻ nhất.</p>
+<h3 id="cong-chot-cong-cu-sau-nghien-cuu">Cổng chốt công cụ sau nghiên cứu<a class="headerlink" href="#cong-chot-cong-cu-sau-nghien-cuu" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>SaaS:</strong> tạo ít nhất hai video dùng lại cùng diễn viên; yêu cầu tải từng clip nguồn; kiểm <code>ffprobe</code> 1080×1920, mặt/giọng, chữ bao bì và quyền dùng vai. Nếu không tải/kiểm nguồn được, loại cho yêu cầu hiện tại.</li>
+<li><strong>API:</strong> chạy cùng bốn cảnh mẫu trên LTX API và FLUX.2, ghi số ảnh tham chiếu, chi phí từng call, số lần retry và tỷ lệ cảnh giữ đúng từng <code>character_id</code>/<code>voice_id</code>. Thử bộ QA mặt/giọng trên bộ ảnh/giọng chuẩn trước khi đặt ngưỡng tự động.</li>
+<li><strong>GPU thuê:</strong> benchmark một cảnh cận mặt có thoại, một cảnh nhiều người, một cảnh phụ và packshot; ghi giờ GPU, VRAM, RAM, chi phí volume và công nghệ sĩ. Chỉ sau đó mới có giá/video có căn cứ.</li>
+</ol></main>
   </div>
 </body>
 </html>
