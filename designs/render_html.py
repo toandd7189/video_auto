@@ -1,4 +1,4 @@
-"""Rebuild the HTML version of the three-option video workflow design."""
+"""Rebuild the HTML version of the standard workflow and implementation options."""
 
 from pathlib import Path
 import re
@@ -25,7 +25,7 @@ page = f'''<!doctype html>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>Thiết kế quy trình tự động hóa video — ba phương án</title>
+  <title>Quy trình chuẩn tự động hóa video và năm phương án</title>
   {style}
 </head>
 <body>
